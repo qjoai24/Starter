@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI agent income audit</title>
+<meta name="claude:search" content="A visual audit report of ten ways to make money with AI agents in 2027, extracted from a social media carousel. Each strategy gets a plain-English explanation, mock regulatory audit findings with fixes, launch and pricing budgets, and a score. Includes a ranked scorecard, a cost-versus-speed map, adjacent business ideas, a next-decade outlook on AI, psychology and the racial wealth gap, and follow-up questions. Reads like a research lab poster or consulting due-diligence memo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f5fa,#070f26);--panel:light-dark(#fff,#0f1d42);--ink:light-dark(#0b1f4b,#e9eefb);--soft:light-dark(#4a5878,#a9b5d4);
+--band:#0b1f4b;--bandInk:#fff;--mag:#e0115f;--magSoft:light-dark(#fde6ef,#3a0f27);--line:light-dark(#d8deeb,#24345f);
+--hi:#e0115f;--md:light-dark(#b85c00,#ffb15c);--lo:light-dark(#3b6b2f,#8fd27a);--blue:light-dark(#2d56c9,#86a6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+h4{font-size:17px;font-weight:700}
+p{margin:0 0 .9em;max-width:70ch}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--band);color:var(--bandInk)}
+.hero p{color:#d6def3}
+.hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,44px);align-items:start}
+@media(max-width:900px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+.kicker{font-weight:600;color:#ff8fb8;margin-bottom:10px}
+.dothis{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.dothis li{background:rgba(255,255,255,.08);border-radius:10px;padding:12px 14px}
+.dothis b{color:#fff}
+.figs{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px}
+.figs div{font-size:14px;color:#c4cfea}
+.figs strong{display:block;font:800 34px/1 "Red Hat Display",sans-serif;color:#fff}
+.board{background:var(--panel);color:var(--ink);border-radius:16px;padding:18px 18px 12px}
+.board h3{font-size:19px}
+.board p.note{color:var(--soft)}
+.rk{display:grid;grid-template-columns:28px minmax(0,1fr) repeat(5,34px);gap:6px;align-items:center;padding:6px 0;border-top:1px solid var(--line);font-size:14.5px}
+.rk.head{border-top:0;font-size:13px;color:var(--soft);font-weight:600}
+.rk.head span{text-align:center}
+.rk .n{font:800 18px "Red Hat Display",sans-serif;color:var(--soft)}
+.rk.top .n{color:var(--mag)}
+.rk .nm{font-weight:600}
+.rk .bar{height:8px;border-radius:4px;background:var(--line);margin-top:5px;overflow:hidden}
+.rk .bar i{display:block;height:100%;background:var(--blue)}
+.rk.top .bar i{background:var(--mag)}
+.rk .sc{font-size:13px;color:var(--soft);font-weight:500}
+.cell{text-align:center;border-radius:6px;font-weight:700;font-size:13.5px;padding:5px 0}
+@media(max-width:520px){.rk{grid-template-columns:22px minmax(0,1fr) repeat(5,26px);gap:4px}.cell{font-size:12.5px}}
+.note{font-size:13.5px;color:var(--soft)}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:6px max(5vw,16px);white-space:nowrap}
+@media(max-width:900px){nav.scroll{position:static}}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+nav a{display:inline-block;padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14.5px}
+nav a:hover,nav a:focus-visible{background:var(--magSoft);outline:none}
+section{border-bottom:1px solid var(--line)}
+.lead{font-size:18px;color:var(--soft);max-width:72ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.ex h4{display:flex;gap:10px;align-items:baseline}
+.ex h4 span{background:#fff1a8;color:#0b1f4b;padding:0 6px;border-radius:4px;font-size:14px}
+.ex ul{margin:0 0 10px;padding-left:20px}
+.ex li{margin-bottom:6px}
+.mo{font-size:15px}
+.mo b{color:var(--mag)}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:16px 0 22px;font-size:15px}
+.meta b{font:800 22px "Red Hat Display",sans-serif;display:block}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Red Hat Display",sans-serif;font-size:14px;color:var(--soft)}
+.tag{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;white-space:nowrap}
+.t-ok{background:light-dark(#e4f3df,#173a1c);color:var(--lo)}
+.t-warn{background:light-dark(#fdf0dc,#3d2a10);color:var(--md)}
+.t-bad{background:var(--magSoft);color:var(--hi)}
+.mapbox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:10px}
+#map{width:100%;height:440px;display:block}
+.dd{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.5vw,30px);margin-bottom:22px}
+.ddh{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;margin-bottom:6px}
+.ddh .num{font:800 40px/1 "Red Hat Display",sans-serif;color:var(--mag)}
+.ddh h3{margin:0;font-size:clamp(22px,2.6vw,28px)}
+.badge{font-weight:700;font-size:14px;border-radius:999px;padding:3px 12px;background:var(--bg);border:1px solid var(--line)}
+.badge.top{background:var(--mag);color:#fff;border-color:var(--mag)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0 18px;padding:0;list-style:none}
+.flow li{background:light-dark(#e8eefc,#1a2a57);border-radius:8px;padding:8px 12px;font-size:14.5px;font-weight:600}
+.flow li+li::before{content:"→";margin-right:8px;color:var(--mag)}
+.dgrid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px}
+@media(max-width:820px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+.find{border-top:1px solid var(--line);padding:12px 0}
+.find:first-of-type{border-top:0}
+.find h5{font:700 16px "Red Hat Display",sans-serif;margin:0 0 4px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.find p{margin:0 0 4px;font-size:15px}
+.find .fix{color:var(--ink)}
+.find .fix b{color:var(--lo)}
+.prices{display:grid;gap:10px}
+.price{background:var(--bg);border-radius:10px;padding:10px 12px}
+.price small{display:block;color:var(--soft);font-size:13px;font-weight:600}
+.price span{font-weight:700;font-size:16px}
+.verdict{margin-top:16px;padding:14px 16px;border-radius:10px;background:var(--magSoft)}
+.verdict b{color:var(--mag)}
+.wealth{display:grid;gap:12px;margin:14px 0}
+.wrow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center}
+.wrow .b{height:30px;border-radius:6px;background:var(--blue);color:#fff;font-weight:700;display:flex;align-items:center;padding:0 10px;font-size:14px;white-space:nowrap}
+@media(max-width:520px){.wrow{grid-template-columns:minmax(0,1fr)}}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.steps li::before{content:counter(s);font:800 30px/1 "Red Hat Display",sans-serif;color:var(--mag)}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.q b{display:block;font-family:"Red Hat Display",sans-serif;font-size:17px;margin-bottom:6px}
+.q span{font-size:14.5px;color:var(--soft)}
+.adj h4{color:var(--mag)}
+.adj ul{margin:0;padding-left:20px}
+.adj li{margin-bottom:8px}
+footer{font-size:14px;color:var(--soft)}
+footer li{margin-bottom:6px}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--soft)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero" id="verdict">
+ <div class="wrap grid">
+  <div>
+   <div class="kicker">Mock regulatory audit · 10 AI-agent income strategies for 2027</div>
+   <h1>Sell measurable outcomes to small businesses first. Banks and crypto can wait.</h1>
+   <p>I extracted every claim from the carousel, stress-tested each strategy the way a regulator would, priced what it takes to run it well, and scored it. The post's closing advice is right — tie your price to measurable results — but half its "opportunities" sit in arenas owned by giants or guarded by heavy regulation.</p>
+   <ul class="dothis">
+    <li><b>Start:</b> AI receptionist and lead-qualifying agents for local service businesses, billed per qualified lead (#05).</li>
+    <li><b>Stack:</b> add invoice and bookkeeping agents through CPA and bookkeeper partners for recurring revenue (#07).</li>
+    <li><b>Avoid for now:</b> bank fraud platforms and crypto pay-per-call APIs — long sales cycles, licensing risk, or a market the post itself says is under $100M.</li>
+   </ul>
+   <div class="figs">
+    <div><strong>30</strong>audit findings</div>
+    <div><strong>12</strong>rated high severity</div>
+    <div><strong>$3K</strong>lowest credible launch budget</div>
+   </div>
+  </div>
+  <div class="board" aria-label="Ranking scorecard">
+   <h3>Best to worst, scored out of 50</h3>
+   <div class="rk head"><span></span><span style="text-align:left">Strategy</span><span title="Speed to first revenue">Speed</span><span title="Capital efficiency">Cash</span><span title="Regulatory ease">Rules</span><span title="Defensibility">Moat</span><span title="Accessible to a small, underestimated founder">Access</span></div>
+   <div id="rank"></div>
+   <p class="note" style="margin-top:10px">Each dimension 1–10, higher is better. "Rules" = how light the regulatory load is. "Access" = how reachable it is for a solo or small founder without elite networks or big capital. My judgement, explained in each deep dive below.</p>
+  </div>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#extract">Source text</a><a href="#claims">Fact-check</a><a href="#map-sec">Cost vs speed</a><a href="#deep">Deep dives</a><a href="#base">Baseline costs</a><a href="#adjacent">Adjacent ideas</a><a href="#decade">Next decade</a><a href="#questions">Your questions</a><a href="#notes">Sources</a>
+</nav>
+
+<section class="band" id="extract">
+ <div class="wrap">
+  <h2>Everything on the screenshots, in one place</h2>
+  <p class="lead">Six screenshots hold three unique slides (2/4, 3/4, 4/4), each captured twice — once in the feed at 4:10 and once on the post page at 4:22. Slide 1/4, likely the cover, was not captured. Text below is transcribed word for word.</p>
+  <div class="meta">
+   <div><b>@aifastlaners</b>Account</div>
+   <div><b>1,234</b>Likes</div>
+   <div><b>16</b>Comments</div>
+   <div><b>86</b>Reposts</div>
+   <div><b>2,085</b>Shares</div>
+   <div><b>4 days</b>Age at capture</div>
+  </div>
+  <p><b>Title:</b> How to Make Money With AI Agents in 2027<br>
+  <b>Caption:</b> "10 ways to turn AI agents into income streams in 2027. Save this for later! Follow @aifastlaners #AIAgents #MakeMoneyWithAI #AIAutomation …"<br>
+  <b>Audio:</b> KREZUS, nost4gic, zori · Serene (Super Slo…)</p>
+  <div class="cols" id="extractList"></div>
+  <div class="card" style="margin-top:18px"><h4><span style="background:#fff1a8;color:#0b1f4b;padding:0 6px;border-radius:4px">2027 in one line</span></h4><p style="margin:0">Build AI agents that solve specific business problems, increase revenue, reduce costs, or mitigate risks. Tie the price of your product to the measurable results it delivers.</p></div>
+ </div>
+</section>
+
+<section class="band" id="claims">
+ <div class="wrap">
+  <h2>Fact-check: most numbers come from companies selling the thing they predict</h2>
+  <p class="lead">No claim on the carousel has a link, date or report title. Real institutions are named, and several statements match forecasts those firms have published, but a regulator would treat every number as unverified until the primary document is in hand. Watch the pattern: Oracle, Salesforce and Amazon are vendors forecasting demand for their own products.</p>
+  <div class="tbl"><table class="stack">
+   <thead><tr><th>#</th><th>Claim</th><th>Who said it</th><th>Audit status</th><th>Why it matters</th></tr></thead>
+   <tbody id="claimRows"></tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band" id="map-sec">
+ <div class="wrap">
+  <h2>Cheap and fast sits top-left — that's where to start</h2>
+  <p class="lead">Each dot is a strategy, placed by the midpoint of its lean launch budget and the months a focused founder needs to land a first paying customer (my estimates). Magenta dots are the top three.</p>
+  <div class="mapbox"><svg id="map" role="img" aria-label="Scatter map of launch cost against months to first revenue for the ten strategies"></svg></div>
+ </div>
+</section>
+
+<section class="band" id="deep">
+ <div class="wrap">
+  <h2>Each strategy, explained and audited</h2>
+  <p class="lead">Audit format borrows from government performance audits: what we found (the condition), the rule or standard it runs into, and the corrective action. <span class="tag t-bad">High</span> can sink the business or create legal exposure; <span class="tag t-warn">Medium</span> erodes margin or trust. Prices are 2026 US dollar ranges, about, for running it well — verify current quotes before you spend.</p>
+  <div id="deepList"></div>
+ </div>
+</section>
+
+<section class="band" id="base">
+ <div class="wrap">
+  <h2>Every strategy shares the same baseline costs</h2>
+  <p class="lead">Budget these on top of the strategy-specific numbers. They're what separates a "side hustle" from a business a bank, client or auditor takes seriously.</p>
+  <div class="tbl"><table class="stack">
+   <thead><tr><th>Item</th><th>Typical cost (about)</th><th>Why a reviewer cares</th></tr></thead>
+   <tbody id="baseRows"></tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band" id="adjacent">
+ <div class="wrap">
+  <h2>Close cousins of these ideas, often easier to win</h2>
+  <p class="lead">Same engine — agents doing measurable work — pointed at markets the giants under-serve.</p>
+  <div class="cols adj" id="adjList"></div>
+ </div>
+</section>
+
+<section class="band" id="decade">
+ <div class="wrap">
+  <h2>The next decade: AI widens the wealth gap by default, and ownership is the counter-move</h2>
+  <p class="lead">AI gains flow to whoever owns the systems, the customers and the data. Workers in the most automatable roles — customer service, office support, data entry — are disproportionately Black and Hispanic. The opportunity is to be on the owning side of the same shift.</p>
+  <div class="cols">
+   <div class="card">
+    <h3>Where the gap starts</h3>
+    <p class="note">Median household net worth, 2022 (Federal Reserve Survey of Consumer Finances)</p>
+    <div class="wealth" id="wealth"></div>
+    <p style="margin:0">McKinsey estimated in 2023 that generative AI could widen the US racial wealth gap by about <b>$43 billion a year by 2045</b> if access and ownership patterns don't change. Black-owned firms are about 3% of US employer businesses (Census Annual Business Survey) against roughly 14% of the population.</p>
+   </div>
+   <div class="card">
+    <h3>Human psychology shifts to bet on</h3>
+    <ul style="padding-left:20px;margin:0">
+     <li><b>Delegation comfort rises.</b> People will let agents shop, book and pay — the businesses agents "trust" (clean data, clear policies) win the sale.</li>
+     <li><b>Trust becomes the scarce asset.</b> Deepfake voice and video scams push demand for verification, "proof of human" and services from people you already know.</li>
+     <li><b>The human premium.</b> As routine work gets cheap, in-person care, culture, coaching and community command higher prices.</li>
+     <li><b>Automation bias.</b> People over-trust confident machines; firms that keep a human check catch the errors competitors ship.</li>
+     <li><b>Loneliness and attention.</b> Companion and engagement AI will grow; ethical lines (minors, dependency) will be regulated.</li>
+    </ul>
+   </div>
+  </div>
+  <h3 style="margin-top:30px">A five-move playbook for minority founders</h3>
+  <ol class="steps" id="playbook"></ol>
+  <div class="card" style="margin-top:18px">
+   <h4>Tell-it-like-it-is policy note</h4>
+   <p style="margin:0">Since 2025, federal policy has moved away from race-based business preferences: the Department of Transportation removed the race- and sex-based presumption in its Disadvantaged Business Enterprise program, the SBA 8(a) program came under heightened review, and the Minority Business Development Agency was ordered cut to its statutory minimum. Don't build a plan that depends on set-asides. Build on customers, CDFI lenders, private supplier-diversity budgets, state and city programs, and status programs that aren't race-based (veteran-owned, HUBZone, women-owned). Check current rules before relying on any program.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="questions">
+ <div class="wrap">
+  <h2>Answer these and I can design your specific business</h2>
+  <p class="lead">Your answers decide which of the top three fits, how to price it, and what to build first.</p>
+  <div class="qs" id="qList"></div>
+ </div>
+</section>
+
+<footer class="band" id="notes">
+ <div class="wrap">
+  <h3>Sources, method and caveats</h3>
+  <ul>
+   <li>Source text: six user-supplied screenshots of an Instagram carousel by @aifastlaners. No other documents were found in this conversation or project.</li>
+   <li>Institution forecasts (First Citizens, Deloitte, eMarketer, Oracle, Salesforce, Goldman Sachs, Google, J.P. Morgan, PwC, Cisco Outshift, IBM, BDO USA/Microsoft, Morgan Stanley, Amazon) are as quoted on the carousel and were not independently retrieved.</li>
+   <li>Wealth figures: Federal Reserve, Survey of Consumer Finances 2022. AI and wealth gap: McKinsey Institute for Black Economic Mobility, 2023. Business ownership: US Census Bureau, Annual Business Survey. Wealth transfer: Cerulli Associates, about $124 trillion through 2048 (2024 estimate).</li>
+   <li>Legal references (TCPA and the FCC's 2024 AI-voice ruling, FTC Act §5 and Operation AI Comply, GLBA Safeguards Rule, Bank Secrecy Act, SR 11-7, CFAA, GENIUS Act of 2025, state AI and privacy laws) are summarized for planning, not legal advice. Laws change; confirm with a licensed attorney in your state.</li>
+   <li>Prices and scores are my estimates from typical 2025–2026 market rates for tools, insurance, audits and services. They're ranges for planning, not quotes.</li>
+   <li>"Mock regulatory audit" is a framing for rigor. No government agency reviewed this.</li>
+  </ul>
+ </div>
+</footer>
+
+<script>
+{
+const S=[
+{n:"01",t:"Autonomous crypto payments",rank:9,sc:[4,6,3,2,5],cost:5,mo:2,short:"Crypto APIs",
+src:["According to First Citizens, AI agents can already independently pay for access to APIs, data, AI models, and other digital services.","First Citizens predicts that in 2027, agents will process an average of at least 500,000 payments per day through the x402 and MPP protocols.","First Citizens estimates that the number of payments will increase by more than 50% compared to 2026, while the total annual payment volume will remain below $100 million."],
+mo2:"Developing paid APIs and data services for AI agents with automatic per-request payments in stablecoins.",
+plain:"You sell data or a tool over the web, and AI agents pay you a few cents per request — automatically, in a stablecoin such as USDC — using machine-payment standards like x402 (which revives the web's old \"402 Payment Required\" code). No invoices, no sign-ups: the agent pays and gets the answer.",
+flow:["Agent calls your API","Gets \"402: payment required\"","Pays cents in USDC","Receives the data"],
+f:[["High","The post's own numbers cap the market","500,000 payments a day is about 182 million a year; under $100 million total volume means the average payment is under about $0.55 — and that pie is shared by every seller worldwide.","Treat agent payments as an extra sales channel on an API you'd sell anyway; also sell monthly keys to humans and companies through a normal card processor."],
+["High","Money-transmission and stablecoin rules","Holding or forwarding other people's funds can make you a money transmitter (FinCEN registration plus state licenses, which cost six to seven figures). Payment stablecoins are now governed by the GENIUS Act (2025).","Only receive payment for your own service, through a regulated facilitator; never custody customer funds; book each receipt as income at fair market value for the IRS; get a one-hour fintech attorney review."],
+["Medium","Data rights","Reselling scraped or licensed data can breach site terms, licenses or copyright.","Sell your own data, value-added public or government data, or data licensed for resale — and keep the paperwork."]],
+p:["$2K–$8K","$150K–$400K","$100–$1,500 (hosting, data, monitoring)","$0.001–$0.05 per request; $49–$499/mo human plans"],
+v:"Cheap to test, tiny market today. A feature, not a company — unless you own unique data agents can't get elsewhere."},
+{n:"02",t:"Digital advertising management",rank:3,sc:[9,8,7,3,8],cost:6,mo:1.5,short:"Ads",
+src:["According to Deloitte, AI agents help plan advertising campaigns, create ad creatives, set up ads, and optimize their performance.","According to an eMarketer forecast cited by Deloitte, global digital advertising spending could exceed $1 trillion in 2027.","Deloitte estimates that AI agents could significantly influence 20% of global digital advertising spending in 2027. By 2030, that share could rise to 50%."],
+mo2:"A service that uses AI agents to analyze advertising campaigns and optimize budgets. Clients pay a monthly subscription fee or pay for achieving agreed-upon performance targets.",
+plain:"You run ads on Meta, Google or TikTok for small businesses. Agents research competitors, write and test dozens of ad variations, and shift budget to winners daily; you set strategy, approve creative and report results.",
+flow:["Client sets a goal","Agents test creative and audiences","Budget shifts to winners","You report and bill"],
+f:[["High","The platforms are automating you away","Meta (Advantage+) and Google (Performance Max) already automate buying and creative, and Meta has reportedly aimed for fully automated ads by end of 2026. \"AI optimizes your budget\" becomes a free button.","Sell what platforms don't: the offer, landing page, speed-to-lead follow-up, CRM tracking and proof of booked revenue."],
+["Medium","Truth in advertising","AI-written claims, fake testimonials and synthetic before/after images can be deceptive under FTC Act §5 and the FTC's 2024 fake-reviews rule. The FTC's 2024 \"Operation AI Comply\" targeted inflated AI income claims.","Human approval of every ad; keep a substantiation file for each claim; never generate reviews or testimonials."],
+["Medium","Performance-pay disputes","\"Pay for targets\" collapses without agreed attribution — clicks, leads and sales get counted differently.","Define the metric in the contract (e.g., booked appointments in the client's CRM); base fee plus bonus; keep ad accounts in the client's name."]],
+p:["$3K–$10K","$120K–$350K","$300–$1,200 (tools, AI usage, reporting)","$1,500–$7,500/mo retainer, or 10–20% of ad spend, plus performance bonus"],
+v:"Fastest first dollar, most crowded field. Win by owning one niche — home care, med spas, barbershops, churches — and charging on booked revenue."},
+{n:"03",t:"Procurement and supply chain",rank:5,sc:[5,6,7,7,6],cost:15,mo:5,short:"Procurement",
+src:["Oracle predicts the growing adoption of teams of specialized AI agents that coordinate manufacturing processes.","In Oracle's example, when a material shortage occurs, AI agents coordinate the evaluation of alternatives and their impact on profit margins, adjustments to production plans, and communication with customers, all within their delegated authority.","Oracle predicts that employees will define objectives, evaluate trade-offs, and make decisions in exceptional circumstances."],
+mo2:"AI agents that find suppliers and compare commercial proposals. Pricing could include a fixed sourcing fee or a commission based on a percentage of verified procurement savings.",
+plain:"Agents find suppliers, send quote requests, compare price, terms and delivery risk, and hand a buyer a ranked shortlist. The human signs. You earn a sourcing fee or a share of the money saved.",
+flow:["Client lists needs","Agents source and request quotes","Compare price, terms, risk","Buyer approves; you bill"],
+f:[["High","Savings are hard to prove","\"Percentage of verified savings\" needs a baseline both sides accept; without one, every invoice becomes an argument.","Lock a baseline price list in the contract before work starts; savings = baseline minus price paid, verified from invoices."],
+["Medium","Authority and liability","An agent that commits spend can bind the client to contracts it shouldn't.","Agents propose, humans approve; written spend limits; errors-and-omissions insurance."],
+["Medium","Conflicts and sanctions","Taking supplier referral fees while the buyer pays you is a conflict; new overseas suppliers may be sanctioned parties.","Disclose or refuse supplier fees; screen suppliers against OFAC lists; be careful pooling competitors' purchasing data."]],
+p:["$8K–$25K","$400K–$1.2M","$500–$3K","$2K–$15K/mo, or 10–30% of verified savings, or $500–$5K per sourcing event"],
+v:"Strong ROI story, slower sale. Go vertical — restaurants, construction subcontractors, clinics — where buyers are small and overpaying."},
+{n:"04",t:"E-commerce and autonomous shopping",rank:6,sc:[7,7,5,4,7],cost:12,mo:3,short:"Shopping",
+src:["In its forecast, Salesforce expects personal AI agents to start making purchases on behalf of users in 2027.","Goldman Sachs believes that agents' ability to compare large numbers of products could change the economics of customer acquisition and give specialized retailers an advantage.","Google recommends adapting product catalogs, product specifications, and shipping policies for automated analysis by agents."],
+mo2:"Personal AI agents that compare prices, purchase products and airline tickets, and book hotels. The service earns an affiliate commission for each purchase or confirmed booking.",
+plain:"Two sides of one shift. Consumer side: a shopping agent that compares and buys, earning affiliate commissions. Merchant side: making a store's catalog, specs and policies readable by everyone else's shopping agents so they pick that store.",
+flow:["Shopper asks an agent","Agent compares listings","Purchase or booking","Commission or merchant fee"],
+f:[["High","Giants own the front door","OpenAI's Agentic Commerce Protocol (with Stripe) and Google's Agent Payments Protocol (AP2), both 2025, put checkout inside assistants with hundreds of millions of users.","Pivot to the merchant side — product-feed cleanup, structured data, agent-readable shipping and return policies (Google's own advice on the slide)."],
+["Medium","Affiliate economics are thin","Amazon pays roughly 1–10% by category; many airlines pay little or nothing; hotels a few percent through travel sites.","Don't rest a business on affiliate income alone; pair it with merchant fees."],
+["Medium","Wrong purchases and disclosure","Agent buying mistakes create chargebacks and complaints; the FTC Endorsement Guides require clear affiliate disclosure; travel sellers face DOT ticket-agent rules.","Confirm-before-buy step, spending caps, plain disclosure on every recommendation."]],
+p:["$5K–$20K","$500K–$2M (consumer app, mostly marketing)","$300–$2K","Merchant: $2.5K–$15K setup + $500–$3K/mo; affiliate: 1–10% per sale"],
+v:"Skip the consumer app. Sell \"agent-ready store\" makeovers to independent and minority-owned brands before their competitors catch on."},
+{n:"05",t:"Sales and customer service",rank:1,sc:[9,9,6,5,9],cost:7,mo:1,short:"Sales and service",
+src:["J.P. Morgan expects companies to increase their adoption of AI agents and suggests that personal agents could become more popular.","According to PwC, AI agents already enable customers to submit large volumes of product and price comparison requests and contact customer support.","PwC believes that sellers will need their own agents to respond to requests from customers' agents, offer personalized pricing, and provide customer support."],
+mo2:"In sales, a company could pay for each potential customer an AI agent qualifies based on predefined criteria. In customer support, payment could be based on each resolved inquiry.",
+plain:"Agents answer every call, chat and text in seconds, 24/7, qualify the lead against the owner's criteria, book the appointment, and resolve routine support. You're paid per qualified lead or per resolved inquiry.",
+flow:["Lead calls or texts","Agent answers in seconds","Qualifies and books","You bill per lead or resolution"],
+f:[["High","Robocall and consent law","The FCC ruled in February 2024 that AI-generated voices are \"artificial voices\" under the TCPA. Outbound AI calls need prior express consent; damages run $500–$1,500 per call.","Go inbound-first; call out only with documented consent; scrub Do Not Call lists; have the agent say it's an AI."],
+["Medium","Recording consent","About a dozen states, including California, Florida, Illinois and Washington, require every party's consent to record.","Greeting states the call is recorded and handled by an AI assistant."],
+["Medium","\"Qualified\" is undefined","Clients dispute leads they don't like.","Write the criteria down (need, budget, timeline, area), give a 7-day dispute window, and treat the CRM as the record."]],
+p:["$3K–$12K","$200K–$600K","$200–$1,500 (voice minutes, numbers, CRM)","$50–$300 per qualified lead; $0.75–$2 per resolved ticket; $1K–$5K setup"],
+v:"Best place to start. Every local business loses money on missed calls, ROI shows up in weeks, and outcome pricing is already normal — Intercom's Fin charges $0.99 per resolution."},
+{n:"06",t:"Multi-agent systems infrastructure",rank:8,sc:[3,2,7,6,3],cost:30,mo:9,short:"Multi-agent infra",
+src:["Vijoy Pandey from Cisco Outshift predicts that enabling AI agents to develop a shared understanding of tasks and coordinate their actions will become one of the key areas of development in 2027.","As the author of Cisco's forecast notes, agents from different developers will need to align their goals, account for each other's constraints, and coordinate decisions when working on shared tasks.","According to IBM, 72% of surveyed organizations have already introduced or plan to introduce AI agent designer roles by 2027."],
+mo2:"A platform for coordinating and monitoring AI agents from different developers, with pricing based on each connected agent or completed task.",
+plain:"Software that lets agents from different vendors share context, split up a job, respect each other's limits and log what they did — plus a control panel for humans to watch it all.",
+flow:["Agents connect","Share task context","Coordinate and log","Billed per agent or task"],
+f:[["High","Competing with free","Open protocols such as MCP and A2A, now stewarded under Linux Foundation projects, plus Microsoft, Google, AWS and Salesforce orchestration tools, give the plumbing away.","Sell implementation and monitoring for one industry (agent operations for law firms or clinics), not a general platform."],
+["Medium","Accountability gaps","When several agents act together, nobody can say which one caused a bad outcome.","Immutable audit logs, per-agent permissions, human sign-off on irreversible actions; map controls to the NIST AI Risk Management Framework."],
+["Medium","Survey conflation","IBM's 72% lumps organizations that \"have\" with those that \"plan to\" — intent, not spending.","Never size a market from intent surveys; count budgets and signed contracts."]],
+p:["$15K–$40K","$1.5M–$5M","$1K–$10K (cloud, observability)","$20–$100 per agent/mo; $0.01–$0.10 per task; $50K–$250K/yr enterprise"],
+v:"Real need, wrong arena for a small starter. Ride the free standards as an integrator instead of fighting them as a platform."},
+{n:"07",t:"Accounting and financial automation",rank:2,sc:[7,8,6,7,8],cost:10,mo:2.5,short:"Accounting",
+src:["In its 2027 forecast, Salesforce provides an example of how a finance department's AI agent identifies a duplicate invoice and flags it for human review.","According to an estimate from BDO USA published by Microsoft, the value of additional work employees can take on and savings on third-party software resulting from company-wide AI adoption could together exceed $100 million in 2027.","BDO USA has already factored AI licensing costs and the time employees will spend learning and managing agents into this estimate."],
+mo2:"AI agents that verify invoices, reconcile documents, and prepare accounting reports. Pricing could be based on each document processed or a monthly subscription.",
+plain:"Agents read invoices and receipts, catch duplicates and mismatches, match payments to bank lines and draft month-end reports — then a human accountant approves.",
+flow:["Documents arrive","Agent extracts and checks","Flags duplicates and mismatches","Accountant approves; you bill"],
+f:[["High","Financial data protection","The FTC's GLBA Safeguards Rule reaches tax preparers and many bookkeeping-type businesses: a written security program, multi-factor login, encryption, and breach notice to the FTC when 500+ people are affected.","Write an information security plan, turn on MFA everywhere, choose AI vendors with no-training and short-retention settings, and log access."],
+["Medium","Accuracy liability","A missed duplicate or wrong category causes real losses and tax errors.","Human sign-off, confidence thresholds that route doubtful items to people, errors-and-omissions insurance, and an engagement letter that limits liability."],
+["Medium","The BDO number isn't a market","The $100 million is one firm's internal value from company-wide AI, mixing \"extra work\" with \"savings\".","Pitch with client math instead: hours saved × hourly cost, plus duplicate payments caught."]],
+p:["$5K–$15K","$300K–$900K (including SOC 2)","$300–$2K","$0.50–$3 per document; $300–$2,500/mo per small business; white-label for CPA firms"],
+v:"Unglamorous, sticky and recurring. Partner with bookkeepers and CPAs who have clients and no time."},
+{n:"08",t:"Banking operations and fraud detection",rank:10,sc:[2,1,2,9,3],cost:250,mo:18,short:"Bank fraud",
+src:["Oracle predicts that in 2027, banks will increasingly delegate complex operational processes to AI agents.","Oracle expects agents to analyze transactions, gather evidence, and prepare recommendations for banking professionals during fraud and money laundering investigations.","Oracle estimates that a large international bank with 3,000 investigators could potentially save up to $180 million annually using AI tools."],
+mo2:"A financial monitoring system powered by AI agents for banks and fintech companies. Clients purchase an enterprise license or pay per check.",
+plain:"When a fraud or money-laundering alert fires, agents pull the transactions, search news and records, and draft the case narrative and a recommendation, so human investigators decide in minutes instead of hours.",
+flow:["Alert fires","Agent gathers evidence","Drafts case and recommendation","Investigator decides; bank pays"],
+f:[["High","Regulator-grade model risk","Banks must validate models (Fed/OCC SR 11-7), vet vendors under the 2023 interagency third-party risk guidance, and run AML programs under the Bank Secrecy Act. Examiners will ask how your agent reached every conclusion.","Explainable outputs, a complete audit trail, independent model validation, and no autonomous filing of suspicious activity reports."],
+["High","Sales cycle and security bar","Expect 12–24 month sales, SOC 2 Type II, penetration tests and multimillion-dollar insurance before a pilot.","Start with fintechs, credit unions or money services businesses — or license your tool to an established compliance vendor."],
+["Medium","The $180 million is vendor math","$180 million over 3,000 investigators is about $60K saved per person per year — an \"up to\" from the company that sells the tools.","Treat vendor forecasts as marketing; run your own pilot metrics such as alerts closed per hour and false-positive rate."]],
+p:["$250K+ for a credible pilot","$3M–$10M","$10K–$60K","$100K–$1M+/yr enterprise license; $0.05–$2 per check"],
+v:"Biggest ceiling, worst starting point. Come back once you have a track record — or enter as a subcontractor or consultant to a vendor."},
+{n:"09",t:"AI agent security",rank:7,sc:[4,5,6,7,5],cost:10,mo:4,short:"Agent security",
+src:["According to Morgan Stanley analysts, companies need to know what data an agent can access, why it needs access, and for how long, while also tracking its actions.","Morgan Stanley predicts that spending on AI agent security could become a more significant driver of market growth in 2027.","In its base case, Morgan Stanley estimates the global market opportunity for AI agent identity and access management solutions at approximately $33 billion."],
+mo2:"An enterprise subscription to a service that manages AI agent access permissions and audits their actions. Pricing depends on the number of agents protected.",
+plain:"A badge system plus security cameras for AI: every agent gets an identity, the least access it needs for the shortest time, and a log of everything it touched.",
+flow:["Inventory every agent","Grant least-privilege access","Log every action","Billed per agent protected"],
+f:[["High","Incumbents bundle it","Microsoft (Entra Agent ID), Okta, CrowdStrike and others are adding agent identity to products customers already pay for.","Be the vendor-neutral expert: assessments, policies, setup across tools, incident drills."],
+["Medium","Credibility gate","Security buyers want credentials, references and insurance before they let you near production.","Earn a recognized certification, publish a free agent-risk checklist mapped to NIST AI RMF and the OWASP Top 10 for LLM applications, start with mid-size firms."],
+["Medium","Unlinked statistic","The $33 billion \"base case\" has no report title or date.","Cite the actual research note in any pitch or leave the number out."]],
+p:["$5K–$15K (consulting start)","$2M–$6M (software product)","$300–$3K","$10K–$75K per assessment; $5–$50 per agent/mo managed"],
+v:"Hot market owned by big vendors. Enter as an \"agent governance audit\" consultant and productize what you repeat."},
+{n:"10",t:"Automated software security testing",rank:4,sc:[6,7,6,8,7],cost:15,mo:3.5,short:"Security testing",
+src:["Amazon CTO Werner Vogels predicts that automated testing of software resilience to attacks will become part of every stage of development in 2027.","According to Amazon's Werner Vogels, developers' AI agents will conduct hundreds or thousands of tests of a product's resilience to attacks before its release.","According to Amazon's forecast, agents will continue testing the product's security throughout its entire operational lifetime after release."],
+mo2:"A subscription for development teams and IT companies to a service where AI agents continuously test software security and check every update.",
+plain:"Agents run thousands of attack-style tests on an app before release and re-test every update afterwards; a human expert confirms real problems and explains the fix.",
+flow:["Developer ships an update","Agents attack-test it","Human triages findings","Subscription per app or team"],
+f:[["High","Testing without permission is a crime","Under the Computer Fraud and Abuse Act and state laws, attacking systems without written authorization is hacking, even with good intent.","Signed scope and rules of engagement for every target; never test systems the client doesn't own; follow cloud providers' testing policies."],
+["Medium","Noise and liability","AI scanners flood teams with false positives, and a missed flaw can lead to claims.","Human validation of every finding, contracts that cap liability, cyber and errors-and-omissions insurance."],
+["Medium","Dual-use tooling","The same tools can be misused by customers or insiders.","Know your customer, keep exploit tooling internal, log every run."]],
+p:["$8K–$25K","$500K–$2M","$300–$2K","$5K–$40K per pentest; $1K–$10K/mo continuous"],
+v:"Durable demand with a credential moat. Start as an AI-assisted penetration-testing service; productize the repeatable parts."}
+];
+
+const claims=[
+["01","500K agent payments/day via x402 and MPP; volume under $100M","First Citizens","t-warn","Plausible forecast","Its own math shows a very small market."],
+["02","Digital ad spend over $1 trillion in 2027","eMarketer via Deloitte","t-ok","In line with industry forecasts","Market is real but platforms capture most value."],
+["02","Agents influence 20% of ad spend, 50% by 2030","Deloitte","t-warn","Unverified","\"Influence\" is not revenue you can capture."],
+["03","Teams of agents coordinate manufacturing","Oracle","t-bad","Vendor forecast","Oracle sells supply-chain software."],
+["04","Personal agents start buying in 2027","Salesforce","t-bad","Vendor forecast","Already happening via OpenAI and Google checkout."],
+["04","Agents favor specialized retailers","Goldman Sachs","t-warn","Plausible, unlinked","Supports the merchant-side angle."],
+["05","Sellers will need their own agents","PwC","t-warn","Plausible, unlinked","Supports the top-ranked strategy."],
+["06","Agent coordination a key 2027 area","Cisco Outshift","t-warn","Plausible, unlinked","Standards are open, so value moves to integration."],
+["06","72% introduced or plan AI agent designer roles","IBM","t-warn","Mixes doers and planners","Intent surveys overstate demand."],
+["07","Over $100M value from AI at one firm","BDO USA via Microsoft","t-bad","Single-firm estimate","Not a market size; Microsoft sells the tools."],
+["08","Up to $180M saved at a 3,000-investigator bank","Oracle","t-bad","Vendor \"up to\" estimate","About $60K per investigator — best case."],
+["09","$33B agent identity market (base case)","Morgan Stanley","t-warn","Unlinked","Big number, no document to check."],
+["10","Continuous AI security testing everywhere","Amazon CTO","t-bad","Vendor forecast","AWS sells the infrastructure; direction is credible."]
+];
+
+const base=[
+["LLC or corporation formation","$50–$500 + $100–$300/yr registered agent","Liability separation; banks and clients expect it"],
+["General liability insurance","$500–$1,500/yr","Client contracts often require it"],
+["Errors-and-omissions (professional) insurance","$1,000–$5,000/yr","Covers mistakes your agents make"],
+["Cyber liability insurance","$1,000–$5,000/yr","Covers data breaches; required by many B2B buyers"],
+["Contract templates and attorney review","$1,500–$5,000 once","Liability caps, outcome definitions, data terms"],
+["AI model usage","$100–$2,000/mo early, scales with volume","Your cost of goods — track it per client"],
+["Automation and CRM tools","$50–$500/mo","Delivery, tracking and proof of results"],
+["Written security program and MFA","$0–$3,000 to set up","Required under GLBA for financial data; buyers ask for it"],
+["SOC 2 (when selling to mid-size or enterprise)","$25K–$80K first year (platform + auditor)","The gate to bigger B2B contracts"],
+["Bookkeeping and tax prep","$150–$500/mo","Clean books unlock loans and investors"]
+];
+
+const adj=[
+["From #05 sales and service",["AI receptionist for home services, med spas, dental and legal offices — paid per booked appointment","Bilingual agents (Spanish, Haitian Creole, Portuguese) for businesses losing non-English-speaking callers","No-show and lapsed-customer win-back agents for salons, gyms and clinics"]],
+["From #07 accounting",["Loan-readiness agent that packages financials for SBA and CDFI lenders","Bookkeeping and giving reports for churches and nonprofits","Sales-tax, 1099 and payroll-deadline compliance agents for micro-businesses"]],
+["From #02 advertising",["Answer-engine optimization: getting local businesses recommended by ChatGPT, Claude and Perplexity","AI-assisted short-form video studio pairing real creators with agent-made variations","Review-response and reputation agents (real reviews only)"]],
+["From #03 procurement",["Bid-finder agent that matches small firms to government and corporate contract opportunities","Grant-finding and grant-drafting agency for nonprofits and small businesses","Group purchasing for independent restaurants or barbershops"]],
+["From #04 e-commerce",["\"Agent-ready store\" makeovers for independent brands","Price-tracking and resale arbitrage tools","Catalog translation for global marketplaces"]],
+["From #08–#10 security and fraud",["Family scam shield: deepfake-voice and elder-fraud protection subscription","Chatbot red-teaming: testing companies' AI assistants for prompt injection and data leaks","AI policy kits for small firms facing state AI laws and the EU AI Act"]],
+["Cross-cutting wealth plays",["Buy-and-automate: acquire a retiring owner's profitable small business with an SBA 7(a) loan, then add agents to lift margins","AI literacy academy funded by employers and workforce boards","Community-owned AI agency structured as a co-op or employee-owned firm"]]
+];
+
+const play=[
+["Own outcomes, not hours.","Hourly work is what AI deflates. Price per booked appointment, per document, per dollar saved — the post's best advice."],
+["Turn trust into distribution.","Churches, barbershops, alumni chapters, fraternities and sororities, chambers of commerce and CDFIs are sales channels giants can't buy. Cultural fluency is a moat."],
+["Buy, then automate.","Millions of baby-boomer owners will sell in the next decade. Acquiring a profitable, boring business with SBA financing and adding agents captures equity, not just income."],
+["Convert cash flow into assets.","Route profits on a schedule into retirement accounts, index funds and real estate. Income closes no gap; owned assets compounding over ten years do."],
+["Keep ownership in the community.","Hire locally, offer equity or profit-sharing, and consider co-op or employee ownership so the gains recirculate."]
+];
+
+const wealth=[["White households",285000],["Hispanic households",61600],["Black households",44900]];
+
+const qs=[
+["How much can you invest in the first six months?","Under $5K, $5K–$25K, $25K–$100K, or more — this decides between service-first and product-first."],
+["How many hours a week can you commit?","Nights and weekends points to #05 or #02; full-time opens #07 and #10."],
+["How technical are you?","No-code, some coding, or engineer — or do you want a technical co-founder?"],
+["Which industries do you already know people in?","Your warm network is your cheapest customer list. Name three."],
+["What's the goal?","$2K–$5K a month on the side, replace a salary, or build something to sell?"],
+["Service or product?","Services pay sooner but need people; products scale but take longer to earn."],
+["What credentials or licenses do you hold?","CPA, insurance, real estate, security certifications, military service — each unlocks a niche."],
+["Where are you, and what languages do your customers speak?","Bilingual markets and under-served regions are big openings."],
+["How much regulatory risk can you stomach?","Finance, crypto and security pay more but carry legal exposure."],
+["What community impact do you want built in?","Local hiring, co-op ownership, a nonprofit arm, or a training pipeline?"]
+];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const total=s=>s.sc.reduce((a,b)=>a+b,0);
+const top3=s=>s.rank<=3;
+const shade=v=>{const a=(0.12+v/10*0.75).toFixed(2);return `background:rgba(45,86,201,${a});color:${v>=6?'#fff':'inherit'}`};
+
+$('rank').innerHTML=[...S].sort((a,b)=>a.rank-b.rank).map(s=>`<div class="rk${top3(s)?' top':''}"><span class="n">${s.rank}</span><div><span class="nm">#${s.n} ${esc(s.t)}</span> <span class="sc">${total(s)}/50</span><div class="bar"><i style="width:${total(s)*2}%"></i></div></div>${s.sc.map(v=>`<span class="cell" style="${shade(v)}">${v}</span>`).join('')}</div>`).join('');
+
+$('extractList').innerHTML=S.map(s=>`<div class="card ex"><h4><span>${s.n}</span>${esc(s.t)}</h4><ul>${s.src.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="mo"><b>Monetization opportunity →</b> ${esc(s.mo2)}</p></div>`).join('');
+
+$('claimRows').innerHTML=claims.map(c=>`<tr><td>${c[0]}</td><td>${esc(c[1])}</td><td>${esc(c[2])}</td><td><span class="tag ${c[3]}">${esc(c[4])}</span></td><td>${esc(c[5])}</td></tr>`).join('');
+
+const sevCls={High:'t-bad',Medium:'t-warn',Low:'t-ok'};
+const pl=["Lean launch (solo, 90 days)","High-level build (12 months, small team)","Running cost per month","What you charge"];
+$('deepList').innerHTML=S.map(s=>`<article class="dd" id="s${s.n}">
+<div class="ddh"><span class="num">${s.n}</span><h3>${esc(s.t)}</h3><span class="badge${top3(s)?' top':''}">Rank ${s.rank} of 10 · ${total(s)}/50</span></div>
+<p>${esc(s.plain)}</p>
+<ol class="flow">${s.flow.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
+<div class="dgrid"><div><h4>Audit findings</h4>${s.f.map(f=>`<div class="find"><h5><span class="tag ${sevCls[f[0]]}">${f[0]}</span>${esc(f[1])}</h5><p>${esc(f[2])}</p><p class="fix"><b>Correct it:</b> ${esc(f[3])}</p></div>`).join('')}</div>
+<div><h4>Price points</h4><div class="prices">${s.p.map((x,i)=>`<div class="price"><small>${pl[i]}</small><span>${esc(x)}</span></div>`).join('')}</div></div></div>
+<div class="verdict"><b>Verdict:</b> ${esc(s.v)}</div></article>`).join('');
+
+$('baseRows').innerHTML=base.map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('');
+$('adjList').innerHTML=adj.map(a=>`<div class="card"><h4>${esc(a[0])}</h4><ul>${a[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+$('playbook').innerHTML=play.map(p=>`<li><div><b>${esc(p[0])}</b> ${esc(p[1])}</div></li>`).join('');
+const wmax=wealth[0][1];
+$('wealth').innerHTML=wealth.map(w=>`<div class="wrow"><span>${esc(w[0])}</span><div><div class="b" style="width:${Math.max(18,w[1]/wmax*100)}%;${w[0].startsWith('White')?'':'background:#e0115f'}">$${w[1].toLocaleString('en-US')}</div></div></div>`).join('');
+$('qList').innerHTML=qs.map((q,i)=>`<div class="q"><b>${i+1}. ${esc(q[0])}</b><span>${esc(q[1])}</span></div>`).join('');
+
+const svg=$('map');
+const lab={"01":"l","04":"l","09":"l","02":"b","05":"r","07":"r","10":"r","03":"r","06":"r","08":"l"};
+function draw(){
+ const W=svg.clientWidth,H=svg.clientHeight,m={l:58,r:20,t:24,b:52};
+ const lx=Math.log10(2),hx=Math.log10(400);
+ const x=k=>m.l+(Math.log10(k)-lx)/(hx-lx)*(W-m.l-m.r);
+ const y=mo=>m.t+Math.sqrt(mo)/Math.sqrt(20)*(H-m.t-m.b);
+ const xt=W<560?[2,10,50,250]:[2,5,10,25,50,100,250];const yt=[1,3,6,12,18];
+ let g=`<rect x="${m.l}" y="${m.t}" width="${x(12)-m.l}" height="${y(4)-m.t}" fill="var(--magSoft)" rx="8"/>`;
+ g+=`<text x="${m.l+8}" y="${m.t+18}" font-size="13" font-weight="700" fill="var(--mag)">Start here</text>`;
+ g+=xt.map(v=>`<line x1="${x(v)}" x2="${x(v)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)"/><text x="${x(v)}" y="${H-m.b+18}" font-size="12.5" text-anchor="middle" fill="var(--soft)">$${v}K</text>`).join('');
+ g+=yt.map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${m.l-8}" y="${y(v)+4}" font-size="12.5" text-anchor="end" fill="var(--soft)">${v} mo</text>`).join('');
+ g+=`<text x="${(W+m.l)/2}" y="${H-10}" font-size="13" text-anchor="middle" fill="var(--soft)">Lean launch budget (log scale) →</text>`;
+ const narrow=W<520;
+ g+=S.map(s=>{const cx=x(s.cost),cy=y(s.mo),c=top3(s)?'var(--mag)':'var(--blue)';const side=lab[s.n];
+  const name=narrow?s.n:`${s.n} ${s.short}`;
+  let tx=cx+11,ty=cy+4,anc='start';
+  if(side==='l'){tx=cx-11;anc='end'} if(side==='b'){tx=cx;ty=cy+22;anc='middle'}
+  if(anc==='start'&&tx+name.length*7>W-m.r){tx=cx-11;anc='end'}
+  return `<circle cx="${cx}" cy="${cy}" r="8" fill="${c}" stroke="var(--panel)" stroke-width="2"/><text x="${tx}" y="${ty}" font-size="13" font-weight="600" text-anchor="${anc}" fill="var(--ink)">${esc(name)}</text>`}).join('');
+ svg.innerHTML=g;
+}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+
+}
+</script>
+</body>
+</html>
