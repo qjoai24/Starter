@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q3 Global due-diligence response</title>
+<meta name="claude:search" content="A response to an independent due-diligence audit of a restoration documentation back-office startup. It answers five investor-style questions, records where the audit is right or wrong, and rebuilds the business as one paid pilot with a three-scenario 24-month take-home model, unit economics, stress tests, buyer and competitor analysis, a monthly acquisition funnel, staffing stages, legal questions for counsel, assumption and risk registers, and a gated 30/60/90-day plan. Reads like a consulting decision memo with line charts and scorecards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&family=Red+Hat+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f5fa,#070f26);--panel:light-dark(#fff,#0f1d42);--ink:light-dark(#0b1f4b,#e9eefb);--soft:light-dark(#4a5878,#a9b5d4);
+--band:#0b1f4b;--mag:#e0115f;--magSoft:light-dark(#fde6ef,#3a0f27);--line:light-dark(#d8deeb,#24345f);
+--md:light-dark(#b85c00,#ffb15c);--lo:light-dark(#2f6b2a,#8fd27a);--blue:light-dark(#2d56c9,#86a6ff);--chip:light-dark(#e8eefc,#1a2a57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0 0 .45em}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+h4{font-size:17px;font-weight:700;margin-top:4px}
+p{margin:0 0 .9em;max-width:72ch}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--band);color:#fff}
+.hero p{color:#d6def3}
+.hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,44px);align-items:start}
+@media(max-width:900px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+.kicker{font-weight:600;color:#ff8fb8;margin-bottom:10px}
+.dothis{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.dothis li{background:rgba(255,255,255,.08);border-radius:10px;padding:12px 14px;color:#e6ecfa}
+.dothis b{color:#fff}
+.figs{display:flex;flex-wrap:wrap;gap:24px;margin-top:22px}
+.figs div{font-size:14px;color:#c4cfea;max-width:160px}
+.figs strong{display:block;font:800 34px/1 "Red Hat Display",sans-serif;color:#fff;margin-bottom:4px}
+.board{background:var(--panel);color:var(--ink);border-radius:16px;padding:18px}
+.board h3{font-size:19px}
+.board p.note{color:var(--soft)}
+.gr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) 38px;gap:10px;align-items:center;padding:5px 0;border-top:1px solid var(--line);font-size:14px}
+.gr a{color:var(--ink);text-decoration:none;font-weight:600}
+.gr a:hover{text-decoration:underline}
+.gr .bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.gr .bar i{display:block;height:100%}
+.gr b{font:800 15px "Red Hat Display",sans-serif;text-align:right}
+.note{font-size:13.5px;color:var(--soft)}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:6px max(5vw,16px);white-space:nowrap}
+@media(max-width:900px){nav.scroll{position:static}}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+nav a{display:inline-block;padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14.5px}
+nav a:hover,nav a:focus-visible{background:var(--magSoft);outline:none}
+section{border-bottom:1px solid var(--line)}
+.lead{font-size:18px;color:var(--soft);max-width:76ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p:last-child{margin-bottom:0}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Red Hat Display",sans-serif;font-size:14px;color:var(--soft)}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700}
+.crit{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.5vw,28px);margin-bottom:18px}
+.crit header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-bottom:12px}
+.crit header h3{margin:0;flex:1 1 260px}
+.grade{font:800 26px/1 "Red Hat Display",sans-serif;border-radius:10px;padding:8px 12px;color:#fff}
+.quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 26px}
+@media(max-width:760px){.quad{grid-template-columns:minmax(0,1fr)}}
+.quad h4{font-size:15px}
+.quad p{font-size:15.5px;margin:0}
+.h-ok{color:var(--lo)}.h-bad{color:var(--mag)}.h-fix{color:var(--blue)}.h-q{color:var(--md)}
+.mix{display:grid;gap:16px;margin:18px 0 8px}
+.mrow h4{margin:0 0 6px;font-size:16px}
+.mrow h4 span{font-weight:500;color:var(--soft)}
+.stackbar{display:flex;height:40px;border-radius:8px;overflow:hidden;background:var(--line)}
+.stackbar div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;padding:0 4px}
+.seg-seat{background:#e0115f}.seg-sub{background:#2d56c9}.seg-file{background:#6b7896}.seg-train{background:#0b8a7a}.seg-acct{background:#2d56c9}
+.legendrow{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:4px}
+.legendrow span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.timeline{display:grid;gap:14px}
+.phase{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.phase .yr{font:800 26px/1.05 "Red Hat Display",sans-serif;color:var(--mag)}
+@media(max-width:640px){.phase{grid-template-columns:minmax(0,1fr)}}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.steps li::before{content:counter(s);font:800 30px/1 "Red Hat Display",sans-serif;color:var(--mag)}
+.steps b{display:block}
+ul.tight{padding-left:20px;margin:0}
+ul.tight li{margin-bottom:8px}
+footer{font-size:14.5px;color:var(--soft)}
+footer li{margin-bottom:6px}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--soft)}.stack td:empty{display:none}}
+.conf{font-size:13px;font-weight:700;border-radius:999px;padding:4px 10px;background:var(--chip);color:var(--blue)}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.t-ok{background:light-dark(#e3f3df,#173016);color:var(--lo)}.t-warn{background:light-dark(#fff0dd,#3a2408);color:var(--md)}.t-bad{background:var(--magSoft);color:var(--mag)}
+.card.now{border:2px solid var(--mag)}
+#chart{display:block;width:100%;height:300px}
+.funnel{display:grid;gap:8px}
+.frow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px;align-items:center;font-size:14.5px}
+.fb{display:flex;align-items:center;gap:8px}.fb i{display:block;height:22px;border-radius:5px;background:var(--blue)}.fb b{font:800 16px "Red Hat Display",sans-serif}
+.frow:nth-last-child(2) .fb i{background:var(--mag)}
+@media(max-width:600px){.frow{grid-template-columns:minmax(0,1fr);gap:2px}}
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}
+.kf div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:13.5px;color:var(--soft)}
+.kf strong{display:block;font:800 22px/1.1 "Red Hat Display",sans-serif;color:var(--ink);margin-bottom:4px}
+.kf b{display:block;color:var(--ink);font-size:14px}
+.stress{display:grid;gap:10px}
+.srow{display:grid;gap:4px;font-size:14.5px}
+.sb{display:flex;align-items:center;gap:10px}.sb i{display:block;height:16px;border-radius:4px;background:var(--blue);flex:none}
+.sb em{font-style:normal;font-weight:700;white-space:nowrap}.sb small{color:var(--mag);font-weight:600}
+.srow:last-of-type .sb i{background:var(--mag)}
+details summary{cursor:pointer}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap grid">
+  <div>
+   <div class="kicker">Response to "Q3 Global Independent Strategic Due-Diligence &amp; Redesign Audit" · December 2026</div>
+   <h1>Proceed, but only to a paid pilot. Everything else waits for evidence.</h1>
+   <p>The audit is right on most points, including two corrections to my last report. Q3 should launch one service: a narrow, legally reviewed File Readiness check for water-mitigation job files. Dedicated seats, software, training and public-sector sales come later, and only if the numbers clear defined gates.</p>
+   <ul class="dothis">
+    <li><b>Base case:</b> about $8,900 a month in owner take-home by month 24, reaching $10,000 around month 26–28. Not in 90 days, and probably not in 12 months.</li>
+    <li><b>Downside:</b> about $2,100 a month by month 24. Viable as a side business, not yet a salary.</li>
+    <li><b>Upside:</b> $10,000 take-home around month 15, if pilots convert well and referrals start early.</li>
+   </ul>
+  </div>
+  <div class="board">
+   <h3>Monthly owner take-home, three scenarios</h3>
+   <svg id="chart" role="img" aria-label="Line chart of monthly owner take-home over 24 months for upside, base and downside scenarios against a $10,000 goal line"></svg>
+   <p class="note" style="margin:8px 0 0">Take-home = operating profit minus a 10% reinvestment reserve, minus a 28% placeholder for owner taxes (CPA to confirm). Includes the cost of hiring an offshore team lead from month 10 and a U.S. part-time QA and account manager from month 16. All inputs are assumptions to test; see the financial model.</p>
+  </div>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#answers">Five questions</a><a href="#audit">Audit response</a><a href="#memo">Decision memo</a><a href="#model">Business model</a><a href="#buyers">Buyers and competitors</a><a href="#funnel">Acquisition engine</a><a href="#finance">Financial model</a><a href="#ops">Operating model</a><a href="#legal">Legal issues</a><a href="#assume">Assumptions</a><a href="#risk">Risks</a><a href="#gates">30/60/90 plan</a><a href="#five">Five actions</a><a href="#sources">Sources</a>
+</nav>
+
+<section class="band" id="answers">
+ <div class="wrap">
+  <h2>The audit's five questions, answered plainly</h2>
+  <p class="lead">These are the questions the audit says Q3 must answer. Each answer is the best current judgment, labeled with how confident it is and what evidence would change it. Three of the five can only be answered for certain after paid pilots. That isn't a dodge: it's the main reason the recommendation is a pilot rather than a launch. Read the answers as hypotheses with a test attached.</p>
+  <div class="qa" id="qaList"></div>
+ </div>
+</section>
+
+<section class="band" id="audit">
+ <div class="wrap">
+  <h2>Where the audit is right, and where I'd push back</h2>
+  <p class="lead">The audit is a fair and useful check on my previous report, and on most points I accept it in full. It caught two factual errors in my last report and one framing error, listed first below. Where I disagree, it's because a recommendation would spend a part-time founder's limited hours on lanes that are slow to pay. Disagreements are labeled so you can weigh them yourself. Nothing here reverses the audit's core instruction to prove one narrow service first.</p>
+  <div class="tbl"><table class="stack">
+   <thead><tr><th>Audit point</th><th>Verdict</th><th>Response</th></tr></thead>
+   <tbody id="auditRows"></tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band" id="memo">
+ <div class="wrap cols">
+  <div>
+   <h2>Executive decision memo</h2>
+   <p><b>Decision:</b> Conditional proceed. Q3 Global should launch one paid pilot offer, File Readiness for water-mitigation job files, in the Dallas–Fort Worth market, starting January 2027. Every other service line is paused until evidence clears the gates in the 30/60/90 plan.</p>
+   <p><b>Why proceed:</b> The founder's six years of claims experience fits a real, recurring problem: incomplete files slow carrier review and payment, which commonly takes 45–90 days on insurance-funded work. The offer needs almost no capital, no Xactimate license at first, and stays administrative, which keeps the legal exposure narrow. Customers can prepay, so Q3 never finances their work.</p>
+   <p><b>Why not more:</b> Seats add $1,600 or more a month of vendor cost each and create working-capital risk. Software and training need proven, proprietary methods first. Public-sector buyers have long cycles and procurement overhead that a part-time founder can't absorb yet.</p>
+   <p><b>What would stop it:</b> fewer than 5 of 15–20 qualified operators showing real intent to pay, no prepaid pilot by day 45, counsel finding the workflow too close to public adjusting, or pilots showing no measurable improvement in file quality.</p>
+  </div>
+  <div class="card">
+   <h3>The offer, in one paragraph</h3>
+   <p>Before a water-mitigation job file goes to the carrier or third-party administrator, Q3 checks it against a written checklist: photos, moisture readings and drying logs, equipment records, signed authorizations, scope notes, and consistency between the documentation and the invoice or estimate. Q3 returns a readiness report listing gaps, fixes purely administrative items such as file naming and package assembly, and tracks repeat issues. Q3 does not interpret coverage, contact the carrier on the contractor's behalf, negotiate, argue for supplements, or certify drying or technical work. An AI pre-check finds likely gaps, and a trained human reviews every file before it's returned. The pilot is $750 prepaid for up to 10 files over 30 days. After that, plans are $499 a month for up to 10 files or $899 a month for up to 20, with additional files at $55 each. All prices are hypotheses to test.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="model">
+ <div class="wrap">
+  <h2>Revised business model: one business now, two options later</h2>
+  <p class="lead">The audit is correct that the previous plan combined three businesses with different buyers, costs and risks. The revised model treats File Readiness as the only business for now. The other two are options that open only when specific evidence exists. That turns a sprawling plan into a series of small, cheap bets, each with a clear go or no-go point. It also means the founder never carries vendor costs that aren't already covered by customer commitments.</p>
+  <div class="cols" id="modelCards"></div>
+ </div>
+</section>
+
+<section class="band" id="buyers">
+ <div class="wrap">
+  <h2>Buyers and competitors</h2>
+  <p class="lead">The buyer is the restoration owner or general manager. The user is the office coordinator or project manager who assembles files. The pain shows up as slow payments, carrier requests for more documentation, and staff hours spent chasing missing items. Water damage is commonly cited as about half of restoration revenue and it happens every day, not just after storms, which makes mitigation files the right starting point. Competitors are mostly software tools and freelancers, which leaves room for a human-verified service that works on top of whatever software a contractor already uses.</p>
+  <div class="cols">
+   <div>
+    <h3>Buyer definition</h3>
+    <div class="tbl"><table class="stack"><thead><tr><th>Element</th><th>Definition</th></tr></thead><tbody id="buyerRows"></tbody></table></div>
+   </div>
+   <div>
+    <h3>Segments, in priority order</h3>
+    <div class="tbl"><table class="stack"><thead><tr><th>Segment</th><th>Why</th><th>When</th></tr></thead><tbody id="segRows"></tbody></table></div>
+   </div>
+  </div>
+  <h3 style="margin-top:26px">The real alternatives a buyer has</h3>
+  <div class="tbl"><table class="stack"><thead><tr><th>Alternative</th><th>Examples</th><th>Strength</th><th>Q3's angle</th></tr></thead><tbody id="compRows"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="funnel">
+ <div class="wrap">
+  <h2>Continuous acquisition engine: about two new subscribers a month, storm or no storm</h2>
+  <p class="lead">The base case needs about one new subscriber a month through month 6, two a month through month 12, and two to three a month after that. The funnel below shows what that takes from a part-time founder each month. Conversion rates are starting assumptions to measure from week one, not facts. Because water losses happen year-round and owners have more time to talk in slow periods, quiet months are the best time to prospect, not the worst. The $250 monthly test budget goes to things that create conversations, not impressions.</p>
+  <div class="card">
+   <h3>Monthly funnel at steady state</h3>
+   <div id="funnelBars" class="funnel"></div>
+  </div>
+  <div class="cols" style="margin-top:18px">
+   <div class="card">
+    <h3>Staying busy when storms are quiet</h3>
+    <ul class="tight" id="lowcat"></ul>
+   </div>
+   <div class="card">
+    <h3>$250 monthly test budget</h3>
+    <div class="tbl"><table><tbody id="budgetRows"></tbody></table></div>
+    <p class="note" style="margin-top:8px">Spend only what produces measured conversations. Unspent budget rolls into the cash reserve.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="finance">
+ <div class="wrap">
+  <h2>Rebuilt financial model: break-even around month 7, $10,000 take-home around month 27</h2>
+  <p class="lead">This model was rebuilt from zero, as the audit requested, and it is deliberately more conservative than my previous version. Seats start only after month 10 with signed 90-day minimums, management hires are included as real costs, and owner taxes and a reinvestment reserve come out before take-home. Subscriptions are billed in advance, so accounts receivable stays near zero and working capital stays small. The biggest swing factor is sales pace, which is why the first 90 days focus entirely on proving it. Every number is a labeled assumption you can change.</p>
+  <div class="cols">
+   <div>
+    <h3>Unit economics per File Readiness customer</h3>
+    <div class="tbl"><table><tbody id="unitRows"></tbody></table></div>
+   </div>
+   <div>
+    <h3>Key figures</h3>
+    <div class="kf" id="kf"></div>
+   </div>
+  </div>
+  <h3 style="margin-top:26px">Scenario snapshots</h3>
+  <div class="tbl"><table class="stack"><thead><tr><th>Month</th><th>Scenario</th><th class="num">Subscribers</th><th class="num">Seats</th><th class="num">Revenue</th><th class="num">Operating profit</th><th class="num">Owner take-home</th></tr></thead><tbody id="snapRows"></tbody></table></div>
+  <div class="cols" style="margin-top:22px">
+   <div>
+    <h3>Stress tests on the base case at month 24</h3>
+    <p>Starting point: $13,692 a month in operating profit.</p>
+    <div id="stress" class="stress"></div>
+   </div>
+   <div class="card">
+    <h3>Concentration limits and cash reserves</h3>
+    <ul class="tight" id="limits"></ul>
+   </div>
+  </div>
+  <details class="card" style="margin-top:18px"><summary><b>Full model assumptions</b></summary><ul class="tight" id="assumeList" style="margin-top:12px"></ul></details>
+ </div>
+</section>
+
+<section class="band" id="ops">
+ <div class="wrap">
+  <h2>Owner-independent operations, built in stages</h2>
+  <p class="lead">The audit is right that working ten hours a week has to be paid for, not promised. In the base case, the offshore team lead ($1,800 a month from month 10) and a U.S. part-time QA and account manager ($2,500 a month from month 16) together cost $4,300 a month, and they're already in the model. Fully replacing the founder with a U.S. operations manager would cost roughly $6,000–$7,000 a month loaded, which the base case can't fund until around month 30. Each stage below opens only when the business can afford it. SOPs are written from the first customer so each hire inherits a documented job.</p>
+  <div class="tbl"><table class="stack"><thead><tr><th>Stage</th><th>Trigger to enter</th><th>Team</th><th>Founder hours a week</th><th>Founder's job</th></tr></thead><tbody id="stageRows"></tbody></table></div>
+  <h3 style="margin-top:26px">What AI does and what people do</h3>
+  <div class="tbl"><table class="stack"><thead><tr><th>Task</th><th>AI (with logs)</th><th>Human (always)</th></tr></thead><tbody id="aiRows"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="legal">
+ <div class="wrap">
+  <h2>Legal and policy issues: questions for Texas counsel</h2>
+  <p class="lead">These are issues to raise with counsel, not legal conclusions. The audit is right that Texas Insurance Code §4102.163 alone doesn't settle whether Q3's work is regulated; what matters is what Q3 actually does, says and is paid for. The most efficient approach is to bring counsel a one-page scope of work, the customer agreement draft, and the outreach scripts, and ask the specific questions below in a single one-hour meeting. That costs a few hundred dollars and removes the plan's largest unknown. The answers then go into the decision register with a date.</p>
+  <div class="tbl"><table class="stack"><thead><tr><th>Area</th><th>What's known</th><th>Question for counsel</th></tr></thead><tbody id="legalRows"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="assume">
+ <div class="wrap">
+  <h2>Assumption register: what's validated and what isn't</h2>
+  <p class="lead">Almost everything that drives the money is still untested, and that's normal at this stage. What matters is that each assumption has a cheap test and a deadline. The register below separates sourced facts from estimates and untested assumptions, as the audit's rules require. Update the status column as pilots produce real numbers. When an assumption fails its test, the decision it supports should be revisited the same week.</p>
+  <div class="tbl"><table class="stack"><thead><tr><th>Assumption</th><th>Status</th><th>Evidence needed</th><th>Cheapest test</th><th>By</th></tr></thead><tbody id="arRows"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="risk">
+ <div class="wrap">
+  <h2>Risk register with owners and triggers</h2>
+  <p class="lead">Each risk has a likelihood and impact on a 1–5 scale, an owner, a trigger that forces action, and a mitigation. Until the first hire, the founder owns every risk. Afterward, operational risks move to the team lead, and legal, financial and strategic risks stay with the founder. The top three by score deserve weekly attention; the rest get a monthly look. Review the register at each 30-day gate.</p>
+  <div class="tbl"><table class="stack"><thead><tr><th>Risk</th><th class="num">L × I</th><th>Trigger</th><th>Mitigation</th><th>Owner</th></tr></thead><tbody id="riskRows"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="gates">
+ <div class="wrap">
+  <h2>30/60/90-day plan, gated by evidence</h2>
+  <p class="lead">The plan assumes a start on Monday, January 4, 2027, so day 30 is February 2, day 60 is March 4 and day 90 is April 3. Each milestone has an owner, cost, deliverable, metric, pass/fail threshold and next decision, as the audit asked. Calendar dates are targets; the gates are what matter. If a gate fails, the next decision says what happens instead of pushing ahead. Stop, pivot and scale criteria follow the table.</p>
+  <div class="tbl"><table class="stack"><thead><tr><th>Gate</th><th>Milestone</th><th>Cost</th><th>Deliverable and metric</th><th>Pass / fail</th><th>Next decision</th></tr></thead><tbody id="gateRows"></tbody></table></div>
+  <div class="cols" style="margin-top:18px" id="spsCards"></div>
+ </div>
+</section>
+
+<section class="band" id="five">
+ <div class="wrap">
+  <h2>The five actions that buy the most evidence for the least cash</h2>
+  <p class="lead">If nothing else in this report gets done in January, do these five. Together they cost under $1,500, and the last one brings cash in. They answer the three biggest unknowns: whether the work is legal as scoped, whether buyers will pay, and whether Q3 can deliver at the assumed cost. Everything else in the plan depends on those answers. Start the first two this week.</p>
+  <ol class="steps" id="fiveList"></ol>
+  <div class="card" style="margin-top:22px">
+   <h3>Blunt recommendation</h3>
+   <p><b>Proceed to a paid pilot. Pause everything else.</b> The concept is sound and the founder's background fits it, but nothing that drives revenue has been proven yet. The base case reaches the $10,000 goal in a little over two years, not months. If 20 conversations and two pilots don't produce paying intent and measurable file improvements by early March 2027, pivot to a different documentation problem or stop. Either outcome is a win compared with spending a year building a company no one has agreed to pay for.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band" id="sources">
+ <div class="wrap">
+  <h3>Sources and caveats</h3>
+  <ul id="srcList"></ul>
+  <p>This is a strategic planning aid, not legal, tax, accounting or investment advice. Model figures are assumptions, not forecasts or results. Confirm legal questions with a Texas attorney and tax treatment with a CPA.</p>
+ </div>
+</footer>
+
+<script>
+{
+const S={
+ base:{th:[0,0,65,77,0,0,1018,1522,2010,1494,1954,2400,3955,4506,5041,4375,4878,5366,6275,6734,7179,8047,8466,8873],op:[-900,-400,100,119,-475,-80,1571,2348,3102,2306,3015,3704,6103,6953,7779,6751,7528,8281,9683,10392,11079,12418,13065,13692],rev:[0,750,1500,2150,1280,1892,5385,6591,7761,11496,12596,13664,19875,21194,22474,26316,27521,28689,32422,33522,34588,38222,39226,40199],cust:[0,0,0,1,2,2.9,4.8,6.7,8.5,10.2,11.9,13.6,15.7,17.7,19.7,21.6,23.4,25.2,27,28.6,30.3,31.9,33.4,34.9],seats:[0,0,0,0,0,0,0,0,0,1,1,1,2,2,2,3,3,3,4,4,4,5,5,5]},
+ down:{th:[0,0,65,0,0,0,195,378,551,0,0,0,390,622,843,0,67,256,436,1042,1204,1358,1505,2079],op:[-900,-400,100,-140,-989,-845,301,583,850,-1096,-855,-625,602,960,1301,-204,103,395,673,1608,1858,2096,2322,3209],rev:[0,750,1500,1775,536,784,3545,4030,4491,4929,5345,5741,8641,9259,9846,13004,13534,14037,14515,17569,18001,18411,18800,21770],cust:[0,0,0,.5,1,1.4,2.4,3.2,4.1,4.9,5.6,6.3,7.5,8.7,9.7,10.7,11.7,12.6,13.5,14.3,15.1,15.8,16.5,17.2],seats:[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3]},
+ up:{th:[0,0,65,413,361,945,2372,3666,4507,4341,5149,6376,8007,9501,10538,10370,11366,12778,13734,15107,16026,17362,18244,19544],op:[-900,-400,100,638,557,1458,3660,5657,6955,6699,7946,9840,12357,14662,16262,16003,17540,19718,21195,23314,24731,26793,28154,30161],rev:[0,750,1500,2900,2772,4117,8384,12962,14899,19398,21259,25683,30421,35458,37847,42788,45082,49931,52134,56893,59009,63683,65716,70307],cust:[0,0,0,2,4,5.9,8.8,11.6,14.4,17.1,19.7,22.3,25.9,29.4,32.8,36.1,39.4,42.6,45.8,48.8,51.9,54.8,57.7,60.6],seats:[0,0,0,0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9]}
+};
+
+const QA=[
+["What exact business outcome are customers paying Q3 to achieve every month?","Every water-mitigation job file reaches the carrier or third-party administrator complete and consistent the first time. That should mean fewer requests for more documentation, fewer returned invoices, less staff time chasing missing items, and potentially faster payment on a cycle that commonly runs 45–90 days. Q3 will measure four things in every pilot: first-pass acceptance rate, documentation requests per file, staff hours per file, and days from invoice to payment, each against a baseline taken before the pilot starts. The renewal reason is that these improvements stop if Q3 stops. Confidence: moderate on the problem existing, untested on willingness to pay. Evidence that would change this: pilots showing no measurable change in requests or rework.","Moderate"],
+["Can Q3 deliver that outcome profitably without the founder doing all the work?","Yes, but not before about month 10–16 in the base case. The model assumes a trained offshore reviewer, employed through a vendor rather than as a Q3 contractor, handles first review with an AI pre-check, and the founder samples files for quality. That gives about $419 of contribution per customer each month, or roughly 64%. An offshore team lead from month 10 and a U.S. part-time QA and account manager from month 16 move daily delivery off the founder. The deciding number is minutes per file: if a reviewer needs more than about 40 minutes per file even with the AI pre-check, margins fall below the floor and the price has to rise or the scope has to narrow.","Moderate, depends on pilot timing data"],
+["Can Q3 acquire customers when restoration and catastrophe activity is low?","Mostly, yes. File Readiness is anchored on everyday water losses such as burst pipes and appliance leaks, not storm surges, and water work is commonly cited as about half of restoration revenue. The subscription base fee doesn't depend on storm volume, though file counts and overages will. Slow seasons are when owners have time for discovery calls, so outreach should peak then. Honest caveat: a long quiet period would slow new signups and lower overage revenue, which is why the model never assumes storm-driven spikes.","Moderate"],
+["Can Q3 survive loss of its largest customer, vendor failure, regulatory change, or a downturn?","With the controls in this plan, yes. Losing the largest customer, about 2 seats plus a subscription, would cut month-24 operating profit by about $1,760, or 13%, because no customer may exceed 20% of contribution. A vendor failure is covered by a qualified backup vendor and Q3-owned accounts and SOPs, so files can move within a week. If counsel finds part of the workflow regulated, the service narrows to purely administrative checks rather than ending. A downturn hurts less than in most industries because restoration is largely insurance-funded, but tighter carrier scrutiny would actually raise demand for complete files.","Moderate to high, if limits are enforced"],
+["Can Q3 produce $10,000 in monthly owner take-home after all real costs, taxes and reinvestment?","In the base case, yes, around month 26–28, once operating profit reaches about $15,400 a month. That figure allows for a 10% reinvestment reserve and a 28% tax placeholder for the CPA to replace. In the upside case it happens around month 15; in the downside case not within 24 months. Reaching it with the founder working ten hours a week or less adds about $4,300 a month in management cost, which the model already includes from month 16. It won't happen in the first 90 days or likely the first 12 months, and the plan shouldn't pretend otherwise.","Low to moderate; the most assumption-sensitive answer"]
+];
+
+const AUD=[
+["XactAI is an add-on, not included in Xactimate Pro","Agree; I was wrong","Verisk's store lists XactAI from $29 per user per month (introductory). Only some pieces, such as AI pricing and XactRebuild, come free with Pro. File Readiness doesn't need Xactimate at all at first; budget about $379 a month when a paying customer needs ESX-level checks."],
+["Don't call 70% recurring revenue passive","Agree; I overstated it","I wrote that seat and subscription revenue \"recurs automatically.\" It recurs only while Q3 keeps delivering, retaining and supervising. The rebuilt model counts that work as real cost."],
+["The ~$19,875 month-24 profit isn't validated","Agree","It was a scenario. The rebuilt base case is more conservative: $13,692 operating profit and $8,873 take-home at month 24, with a downside of $3,209 and $2,079."],
+["Missing costs: owner labor, sales, legal, supervision, bad debt","Agree","Now included: management hires, rework and service recovery, US QA sampling, processing, legal reserve, insurance and a reinvestment reserve. Founder sales time is valued in the CAC figure."],
+["Three businesses, not one","Agree","Only File Readiness launches. Seats and software or training become options with entry gates."],
+["Seats undefined; working-capital risk","Agree","Seats require a defined scope of hours and files, a 90-day minimum, a one-month deposit, billing in advance, and vendor terms that mirror the customer's."],
+["Don't assume File Readiness is outside adjusting regulation","Agree","It's the first gate. Counsel reviews scope, scripts and contracts before the first pilot is sold."],
+["Public-sector market as a research lane","Partly disagree","Selling directly to cities or school districts means long procurement cycles, bonding and vendor registration that a part-time founder can't absorb now. A better route is serving restoration contractors who already hold cooperative contracts, such as BuyBoard's General Disaster Recovery and Restoration Services contract, which carry heavy documentation requirements. Revisit direct public sales after month 18."],
+["Prospect through public and independent adjusters","Partly disagree","Independent adjusters work for carriers and public adjusters represent policyholders, so both create conflict and regulatory risk. Treat them as sources of market insight only, with no referral fees, until counsel approves."],
+["Private-equity buyers won't be easy to attract","Agree","Platforms move to the segment list after month 9, approached through regional operations leaders with case studies. Acquisition is an option, not a plan."],
+["Licensing the Claude system as software is premature","Agree","Parked until at least 25 subscribers and a documented, measurably better method exist."],
+["Scorecard: Strategic thinking B−, execution readiness C","Agree on readiness","Execution readiness is a C because nothing is validated yet. That's normal before a first customer, and this plan is designed to raise it to a B by day 90 with evidence."]
+];
+
+const MODEL=[
+["Now: File Readiness","Launches January 2027","Pre-submission completeness and consistency checks on water-mitigation files, priced as a prepaid pilot and then a monthly subscription with included files. Low capital, prepaid, administrative scope, measurable outcome. This is the whole company until the day-90 gate."],
+["Option 1: Managed capacity (seats)","Opens after 15+ subscribers, about month 10","A defined, dedicated coordinator for one customer, with set hours, file volume, service levels and exclusions. Requires a 90-day minimum, deposit and billing in advance. Opens only when at least two customers ask for more capacity than a subscription covers."],
+["Option 2: Software or training","Opens after 25+ subscribers and a proven method","License the checklist and reporting method, or train customers' own staff. Requires proof that Q3's method measurably beats generic software checks, plus product, security, support and IP work. Not before month 18."]
+];
+
+const BUY=[["Buyer","Owner or general manager of a restoration company"],["User","Office coordinator, project manager or estimator who assembles files"],["Decision maker","Owner; GM or operations manager in multi-crew shops"],["Pain","Carrier or third-party administrator requests for more documentation, returned invoices, slow payment, admin overload"],["Trigger","A rejected or delayed file, a new program relationship, hiring an admin, a backlog after a busy month, a new location"],["Alternatives","Do it in-house, job-management software checks, a freelancer, or nothing"],["Outcome","Files complete the first time; fewer requests; fewer staff hours per file; faster payment"],["Renewal reason","Measured improvement that disappears if the service stops; monthly report shows it"]];
+
+const SEG=[["Owner-led water-mitigation shops, 5–20 staff, DFW","Fast decisions, daily water losses, owner feels the pain directly","Day 1"],["Full-service restoration firms with program (TPA) work","Strict documentation standards and scorecards","Day 1"],["Multi-location franchisees","Same checklist across locations; larger accounts","After 5 subscribers"],["Contractors holding public cooperative contracts","Heavy public documentation and billing requirements","After 10 subscribers"],["Private-equity platform regions","Standardization across acquisitions; seat candidates","After month 9, with case studies"]];
+
+const COMP=[["Do it in-house","Office coordinator or owner","Free on paper; knows the jobs","Q3 is cheaper than added staff hours and catches what busy staff miss"],["Job-management software","Cotality DASH (compliance tracking), Albi, Xcelerate, PSA, JobSight","Built into daily workflow; increasingly adds AI","Software flags blanks; it doesn't judge consistency or fix the package. Q3 works on top of any platform."],["Estimating AI","Verisk XactAI add-on (from $29 per user per month)","Speeds estimate drafting","Drafting faster doesn't make documentation complete; Q3 checks the whole file"],["Freelancers","Upwork and Fiverr listings from about $99 an estimate or $185 an hour","Cheap and flexible","No process, security or accountability; Q3 offers a written checklist, logs and human sign-off"],["Outsourced estimating firms","Restimate, Redefined Restoration, offshore firms","Estimate production","Different job; potential partners or vendors, not head-to-head competitors"]];
+
+const FUN=[["Accounts researched and verified",80],["Personalized first touches",60],["Engaged replies or conversations",15],["Discovery calls",8],["Paid pilots",3],["New subscribers",2]];
+
+const LOW=["Anchor on everyday water losses, which don't depend on storms.","Run discovery and outreach hardest in slow months, when owners have time.","Distributor counter days and drying-equipment reps put Q3 in front of crews every week.","Referral credit: one free month for a customer whose referral subscribes.","A free \"file readiness score\" on a synthetic sample file as a standing lead magnet.","One useful post a week on documentation issues; repurpose into email and LinkedIn.","Local Restoration Industry Association and trade events for relationships."];
+
+const BUD=[["Prospecting data (free tiers first)","$0"],["Business email and domain","$25"],["Distributor breakfasts or event fees","$75"],["LinkedIn Sales Navigator during outreach sprints only","$50"],["Lead magnet and one-page offer design","$50"],["Testing reserve","$50"],["Total","$250"]];
+
+const UNIT=[["Average subscription price","$650"],["Offshore reviewer labor (about 15 files × 0.6 hours × $12)","−$108"],["AI pre-check usage","−$30"],["U.S. QA sampling","−$40"],["Payment processing (about 3%)","−$20"],["Rework and service recovery (about 5%)","−$33"],["Contribution per customer per month","$419 (64%)"],["Pilot: $750 prepaid, about $250 cost","$500"]];
+
+const KF=[["Break-even","Month 7","base case, sustained"],["Peak cash need","About $4,100","base; about $6,500 downside without gates"],["Cash CAC","About $125","$250 budget ÷ 2 new customers"],["Loaded CAC","About $875","adds about 15 founder hours at $50"],["Payback","About 2 months","loaded CAC ÷ $419"],["Take-home hurdle","$15,400 operating profit","for $10,000 after reserve and tax placeholder"]];
+
+const STRESS=[["Lose largest customer (2 seats + 1 subscription)",-1763],["Vendor prices +20%",-2354],["Subscription price −15%",-3403],["Churn 5% instead of 3%",-2900],["All four together",-9500]];
+
+const LIM=["No customer above 20% of monthly contribution.","No more than 3 seats per customer until 12 months of tenure.","Seats: 90-day minimum, one-month deposit, billed in advance; vendor terms mirror customer terms.","Subscriptions billed in advance by card or ACH; no net-30 terms.","Cash reserve of at least 2 months of fixed and management costs plus 1 month of vendor seat costs (about $20,000 at month 24 in the base case).","Hire management only when operating profit has covered its cost for 3 straight months."];
+
+const ASSUME=["Start January 2027; dates shift if later.","Pilots: 1 in month 2, 2 each in months 3 and 4, at $750 each.","New subscribers per month, base: 1 (months 4–6), 2 (months 7–12), 2.5 (months 13–24). Downside: 0.5, 1, 1.5. Upside: 2, 3, 4.","Monthly churn: base 3%, downside 5%, upside 2%.","Average subscription: base $650, downside $550, upside $700.","Seats: $2,600 a month, cost $1,928 (vendor $1,600 + supervision $250 + processing $78). Base: first in month 10, then every 3 months.","Overflow files from month 7: 10 a month, then 20 from month 13, at $225 with $85 contribution.","Fixed costs: $900 a month (months 1–3), $1,300 (4–9), $1,700 (10+), covering software, insurance, accounting, marketing, legal reserve and later Xactimate.","Management: offshore team lead $1,800 a month from month 10; U.S. part-time QA and account manager $2,500 from month 16.","Startup one-time costs about $2,500 (legal consult, filings if needed, website, insurance deposits).","Take-home = operating profit × 0.9 (reinvestment reserve) × 0.72 (tax placeholder)."];
+
+const STAGES=[["1. Founder-led","First pilot","Founder + Claude","12–15","Sell, deliver, write SOPs from the first file"],["2. Assisted","5 subscribers","+ part-time offshore reviewer through a vendor","12–15","Sell, QA-sample, train reviewer"],["3. Team-led","15 subscribers and 3 months of covered cost","+ offshore team lead","10–12","Sell, account reviews, exceptions"],["4. Managed","25 subscribers","+ U.S. part-time QA and account manager","8–10","Strategy, key accounts, finance, hiring"],["5. Owner-independent","Operating profit about $22,000+","+ U.S. operations manager","5–8","Board-style oversight, capital, partnerships"]];
+
+const AI=[["Prospect research and verification","Find and verify public business data; draft notes","Approve every contact and message"],["Outreach drafting","Draft personalized emails from verified facts","Edit, approve, send"],["File pre-check","Compare file against checklist; flag likely gaps","Review every file; decide what's a real gap"],["Readiness report","Draft the report","Approve and sign off"],["Admin fixes","Suggest file names and package order","Apply and verify"],["Customer communication","Draft updates","Send; all commitments human-made"],["Finance","Calculate scenarios; flag margin and cash issues","Approve invoices, payments and pricing"]];
+
+const LEGAL=[["Public adjusting (Tex. Ins. Code ch. 4102)","§4102.163 bars contractors from acting as public adjusters on property they service; the chapter regulates adjusting on behalf of insureds.","Does pre-submission administrative review for a contractor, with no carrier contact, fall outside ch. 4102? Which words or activities would bring it inside?"],["Supplements","Advocacy-style supplement work is the highest-risk activity.","Can Q3 prepare any supplement documentation at all, and under what limits?"],["Customer agreement","Not yet drafted.","Scope, exclusions, data ownership, liability cap, indemnity and dispute terms appropriate for Texas?"],["Text marketing (SB 140)","Since Sept. 1, 2025, Texas telemarketing registration can apply to marketing texts; exemptions exist.","Does any planned texting require registration, or does the current or former customer exemption cover it?"],["AI law (TRAIGA)","Effective Jan. 1, 2026; obligations vary by use case.","Do Q3's AI uses (pre-checks, drafting) trigger any disclosure or documentation duty?"],["Privacy and data","Files contain homeowner personal data and photos of home interiors.","What data processing terms and breach-notice duties apply, including the Texas data privacy act's small-business provisions?"],["Offshore access","Cross-border access to customer files.","What customer consent language and vendor contract terms are required?"],["Worker classification","Vendor employs reviewers.","Does the vendor structure keep reviewers as the vendor's employees, not Q3's?"],["Entity status","LLC formed 2021; current status unknown.","Is the LLC in good standing, and does anything need reinstating before contracting?"]];
+
+const AR=[["Restoration owners will pay $499–$899 a month for File Readiness","Untested","Signed, prepaid pilots converting to subscriptions","15–20 discovery calls; 2 pilots","Day 45"],["Incomplete files cause measurable delays","Sourced (trade sources), not verified locally","Baseline counts of documentation requests and payment days","Collect baselines in pilots","Day 60"],["Reviewer needs ≤40 minutes per file with AI pre-check","Untested","Timed reviews on 30+ files","Golden set of synthetic files, then pilots","Day 60"],["Water work is about half of restoration revenue","Sourced (trade estimate)","Check in discovery with each prospect","Ask in calls","Day 30"],["Payment cycles of 45–90 days on insurance work","Sourced (trade sources)","Customer-specific aging reports","Ask for anonymized aging in pilots","Day 60"],["2 new subscribers a month from part-time outreach","Untested","Funnel conversion data","Track weekly from day 8","Day 90"],["3% monthly churn","Untested","Renewal data","First renewals","Month 6"],["Offshore reviewer at about $12 an hour all-in","Estimate","Written vendor quotes","RFP to 3 vendors","Day 30"],["File Readiness is outside ch. 4102","Unknown, needs counsel","Counsel's written guidance","One-hour consult","Day 14"],["XactAI add-on from $29 per user per month","Sourced (Verisk store, introductory)","Current Verisk quote","Ask Xactware","When needed"]];
+
+const RISK=[["No paying demand at target price",4,5,"Fewer than 5 of 15 show intent","Narrow segment or reprice; pivot by day 60","Founder"],["Work found to be regulated adjusting",2,5,"Counsel flags any activity","Remove that activity; stay administrative","Founder"],["Delivery slower than modeled",3,4,"Over 40 minutes a file after 30 files","Tighten checklist; raise price; narrow scope","Founder, then team lead"],["Founder time runs out",4,4,"Over 15 hours a week for 3 weeks","Delegate review earlier; pause new sales","Founder"],["Data breach or business email fraud",2,5,"Any suspicious login or payment-change request","MFA, call-back rule, logs, cyber insurance, incident plan","Founder"],["Vendor quality or failure",3,3,"Error rate over 5% or missed deadlines","Backup vendor; Q3-owned accounts and SOPs","Team lead"],["Customer concentration",3,4,"Any customer above 20% of contribution","Cap seats; add accounts first","Founder"],["Software vendors add similar checks",3,3,"DASH or XactAI launch comparable features","Stay software-neutral; sell judgment and outcomes","Founder"],["Price pressure",3,3,"Win rate under 20% on proposals","Re-segment toward program-heavy shops","Founder"],["Slow storm years lower file counts",3,2,"File volume down 30% for 2 months","Base fees carry costs; increase outreach","Founder"]];
+
+const GATES=[["Day 7 (Jan 11)","Foundation: LLC verified; MFA and business email live; scope one-pager written","$0–$300","Status confirmed; written scope","Pass: in good standing. Fail: fix filings first","Book counsel"],["Day 14 (Jan 18)","Legal consult on scope, scripts, agreement","$300–$600","Written guidance","Pass: approved, possibly with edits. Fail: redesign scope","Start selling pilots"],["Day 30 (Feb 2)","Discovery: 15–20 conversations; synthetic sample and readiness report built","$250","Count of qualified operators with real intent","Pass: 5+ of 15 intend to pay $300+. Fail: change segment or offer","Offer paid pilots"],["Day 45 (Feb 17)","First paid pilots running","About $250 delivery cost each","2 prepaid pilots; baselines captured","Pass: 2 prepaid. Fail: 0, so pause and re-interview","Deliver and measure"],["Day 60 (Mar 4)","Pilot results","Within pilot revenue","Requests per file, rework, minutes per file, customer rating","Pass: measurable gain and 40 minutes or less per file. Fail: pivot scope","Convert to subscriptions"],["Day 90 (Apr 3)","First recurring revenue; vendor reviewer quoted","Self-funded","2+ subscribers; contribution margin; cash collected","Pass: 2+ subscribers at 55%+ margin. Fail: stop or pivot","Scale outreach; plan stage 2"]];
+
+const SPS=[["Stop","No prepaid pilot by day 60; counsel says the core service is regulated work Q3 can't perform; pilots show no measurable improvement."],["Pivot","Demand exists but in a different file type (fire, contents, roofing) or buyer (program-heavy firms or franchisees); delivery is too slow at the price; customers want estimate QA more than readiness."],["Scale","2+ subscribers by day 90 at 55%+ contribution; 1+ referral; review time at or under 40 minutes; founder at or under 15 hours a week."]];
+
+const FIVE=[["Verify the LLC's standing","Check Texas Secretary of State and Comptroller records this week. Cost: $0–$300. Answers whether Q3 can legally contract."],["Book a one-hour Texas insurance-law consult","Bring the scope one-pager, draft agreement and outreach scripts. Cost: about $300–$600. Answers the plan's largest unknown."],["Build the proof asset","Create one synthetic water-mitigation file with planted gaps, plus the readiness report Q3 would return. Cost: $0 with Claude. Powers every sales conversation and becomes the reviewer-training set."],["Hold 15–20 discovery conversations","Owner-led water-mitigation shops in DFW first. Cost: time plus about $250 in outreach and breakfasts. Answers whether buyers will pay."],["Sell two prepaid pilots at $750","Capture baselines before starting. Brings in $1,500 and the first real data on time per file and customer value."]];
+
+const SRC=[["Verisk Xactimate store and product page (XactAI add-on pricing)","https://www.xactware.com/home/products/xactimate.html"],["Verisk XactAI pricing help article","https://xactware.helpdocs.io/l/enUS/article/5cnqoxxb2h-xact-contents-xact-ai-pricing"],["Verisk XactAI overview","https://www.verisk.com/products/xactai/"],["Tygart Media, Restoration accounts receivable (45–90 day insurance cycle)","https://tygartmedia.com/restoration-accounts-receivable/"],["Levelset, DSO and construction payment benchmarks","https://levelset.com/blog/dso-calculate-days-sales-outstanding"],["R&R Magazine, accounts receivable battles with carriers","https://www.randrmagonline.com/articles/88321-ways-to-avoid-accounts-receivable-battles-with-insurance-carriers"],["DocuSketch, Xactimate estimating services guide","https://www.docusketch.com/post/xactimate-estimating-services-guide"],["Upwork Xactimate estimate listing (about $99)","https://www.upwork.com/services/product/admin-customer-support-the-best-xactimate-asbestos-abatement-estimate-from-xactimate-expert-1928479076286844524"],["Tygart Media, Restoration software guide 2026","https://tygartmedia.com/restoration-software-guide-2026/"],["Cotality, restoration management software (DASH)","https://www.cotality.com/resources/five-advantages-restoration-management-software"],["BuyBoard General Disaster Recovery and Restoration Services contract 675-22 (via Pavilion)","https://www.withpavilion.com/solicitations/8e93a352-d344-4b65-9a61-0e05eeec404c/contracts/buyboard_675-22_target-solutions"],["Crestmont Capital, restoration statistics (water share of revenue)","https://www.crestmontcapital.com/blog/restoration-company-statistics"],["Texas Insurance Code ch. 4102","https://statutes.capitol.texas.gov/Docs/IN/htm/IN.4102.htm"],["Morgan Lewis on Texas SB 140","https://www.morganlewis.com/pubs/2025/09/texas-telephone-solicitation-law-now-covers-text-messages"],["Texas Attorney General on TRAIGA","https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights"]];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=n=>(n<0?'−':'')+'$'+Math.abs(Math.round(n)).toLocaleString('en-US');
+const rows=(id,data)=>$(id).innerHTML=data.map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('');
+
+$('qaList').innerHTML=QA.map((q,i)=>`<article class="crit"><header><h3>${i+1}. ${esc(q[0])}</h3><span class="conf">Confidence: ${esc(q[2])}</span></header><p style="margin:0;max-width:none">${esc(q[1])}</p></article>`).join('');
+$('auditRows').innerHTML=AUD.map(a=>`<tr><td><b>${esc(a[0])}</b></td><td><span class="tag ${a[1].startsWith('Agree')?'t-ok':'t-warn'}">${esc(a[1])}</span></td><td>${esc(a[2])}</td></tr>`).join('');
+$('modelCards').innerHTML=MODEL.map((m,i)=>`<div class="card${i===0?' now':''}"><h3>${esc(m[0])}</h3><p class="note" style="font-weight:600">${esc(m[1])}</p><p>${esc(m[2])}</p></div>`).join('');
+rows('buyerRows',BUY);rows('segRows',SEG);rows('compRows',COMP);
+$('funnelBars').innerHTML=FUN.map(f=>`<div class="frow"><span>${esc(f[0])}</span><div class="fb"><i style="width:${Math.max(4,f[1]/80*100)}%"></i><b>${f[1]}</b></div></div>`).join('')+`<p class="note" style="margin:10px 0 0">Assumed rates: 25% engagement, about 50% of engaged to a call, about 35% of calls to a paid pilot, about 65% of pilots to a subscription. Measure the real rates from week one.</p>`;
+$('lowcat').innerHTML=LOW.map(x=>`<li>${esc(x)}</li>`).join('');
+$('budgetRows').innerHTML=BUD.map((b,i)=>`<tr${i===BUD.length-1?' class="tot"':''}><td>${esc(b[0])}</td><td class="num">${esc(b[1])}</td></tr>`).join('');
+$('unitRows').innerHTML=UNIT.map((u,i)=>`<tr${i===6?' class="tot"':''}><td>${esc(u[0])}</td><td class="num">${esc(u[1])}</td></tr>`).join('');
+$('kf').innerHTML=KF.map(k=>`<div><strong>${esc(k[1])}</strong><b>${esc(k[0])}</b><span>${esc(k[2])}</span></div>`).join('');
+const snapM=[6,12,18,24],names={base:'Base',down:'Downside',up:'Upside'};
+$('snapRows').innerHTML=snapM.map(m=>['down','base','up'].map(k=>{const s=S[k],i=m-1;return `<tr${k==='base'?' class="tot"':''}><td>${m}</td><td>${names[k]}</td><td class="num">${s.cust[i]}</td><td class="num">${s.seats[i]}</td><td class="num">${money(s.rev[i])}</td><td class="num">${money(s.op[i])}</td><td class="num">${money(s.th[i])}</td></tr>`}).join('')).join('');
+$('stress').innerHTML=STRESS.map(s=>{const left=13692+s[1];return `<div class="srow"><span>${esc(s[0])}</span><div class="sb"><i style="width:${left/13692*62}%"></i><em>${money(left)} <small>(${money(s[1])})</small></em></div></div>`}).join('')+`<p class="note" style="margin-top:8px">All figures are approximate. Even the combined case stays profitable, but take-home falls to roughly $2,700, which is why reserves and limits matter. Late payments affect cash timing rather than profit; seat deposits cover the first month.</p>`;
+$('limits').innerHTML=LIM.map(x=>`<li>${esc(x)}</li>`).join('');
+$('assumeList').innerHTML=ASSUME.map(x=>`<li>${esc(x)}</li>`).join('');
+rows('stageRows',STAGES);rows('aiRows',AI);rows('legalRows',LEGAL);
+$('arRows').innerHTML=AR.map(a=>`<tr><td>${esc(a[0])}</td><td><span class="tag ${a[1].startsWith('Sourced')?'t-ok':a[1].startsWith('Estimate')?'t-warn':'t-bad'}">${esc(a[1])}</span></td><td>${esc(a[2])}</td><td>${esc(a[3])}</td><td>${esc(a[4])}</td></tr>`).join('');
+$('riskRows').innerHTML=[...RISK].sort((a,b)=>b[1]*b[2]-a[1]*a[2]).map(r=>`<tr><td><b>${esc(r[0])}</b></td><td class="num"><span class="tag ${r[1]*r[2]>=15?'t-bad':r[1]*r[2]>=9?'t-warn':'t-ok'}">${r[1]} × ${r[2]} = ${r[1]*r[2]}</span></td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td></tr>`).join('');
+rows('gateRows',GATES);
+$('spsCards').innerHTML=SPS.map(s=>`<div class="card"><h3>${esc(s[0])} if…</h3><p>${esc(s[1])}</p></div>`).join('');
+$('fiveList').innerHTML=FIVE.map(f=>`<li><div><b>${esc(f[0])}</b>${esc(f[1])}</div></li>`).join('');
+$('srcList').innerHTML=SRC.map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join('');
+
+const svg=$('chart');
+function draw(){
+ const W=svg.clientWidth,H=svg.clientHeight,m={l:52,r:22,t:16,b:34};
+ const max=20000,x=i=>m.l+i/23*(W-m.l-m.r),y=v=>m.t+(1-v/max)*(H-m.t-m.b);
+ let g=[0,5000,10000,15000,20000].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${m.l-6}" y="${y(v)+4}" font-size="12" text-anchor="end" fill="var(--soft)">$${v/1000}K</text>`).join('');
+ g+=[1,6,12,18,24].map(mo=>`<text x="${x(mo-1)}" y="${H-12}" font-size="12" text-anchor="${mo===24?'end':mo===1?'start':'middle'}" fill="var(--soft)">Mo ${mo}</text>`).join('');
+ g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(10000)}" y2="${y(10000)}" stroke="var(--mag)" stroke-width="2" stroke-dasharray="6 5"/><text x="${m.l+6}" y="${y(10000)-6}" font-size="12.5" font-weight="700" fill="var(--mag)">$10K goal</text>`;
+ const lines=[['up','Upside','var(--lo)'],['base','Base','var(--blue)'],['down','Downside','var(--soft)']];
+ g+=lines.map(([k,l,c])=>{const d=S[k].th.map((v,i)=>`${i?'L':'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');const lv=S[k].th[23];return `<path d="${d}" fill="none" stroke="${c}" stroke-width="${k==='base'?3.5:2.5}" stroke-linejoin="round"/><text x="${x(23)-4}" y="${y(lv)+(k==='base'?20:-8)}" font-size="12.5" font-weight="700" text-anchor="end" fill="${c}">${l} ${money(lv)}</text>`}).join('');
+ svg.innerHTML=g;
+}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+}
+</script>
+</body>
+</html>
