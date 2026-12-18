@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q3 Global blueprint critique</title>
+<meta name="claude:search" content="A section-by-section critique of a restoration estimating and documentation back-office business blueprint. It grades each section, corrects outdated facts, lists the plan's strengths, redesigns the revenue model for recurring income, and projects AI, climate, cyber-attack and economic forces from 2027 to 2036. Reads like a consulting due-diligence memo or report card with charts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&family=Red+Hat+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f5fa,#070f26);--panel:light-dark(#fff,#0f1d42);--ink:light-dark(#0b1f4b,#e9eefb);--soft:light-dark(#4a5878,#a9b5d4);
+--band:#0b1f4b;--mag:#e0115f;--magSoft:light-dark(#fde6ef,#3a0f27);--line:light-dark(#d8deeb,#24345f);
+--md:light-dark(#b85c00,#ffb15c);--lo:light-dark(#2f6b2a,#8fd27a);--blue:light-dark(#2d56c9,#86a6ff);--chip:light-dark(#e8eefc,#1a2a57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0 0 .45em}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+h4{font-size:17px;font-weight:700;margin-top:4px}
+p{margin:0 0 .9em;max-width:72ch}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--band);color:#fff}
+.hero p{color:#d6def3}
+.hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,44px);align-items:start}
+@media(max-width:900px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+.kicker{font-weight:600;color:#ff8fb8;margin-bottom:10px}
+.dothis{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.dothis li{background:rgba(255,255,255,.08);border-radius:10px;padding:12px 14px;color:#e6ecfa}
+.dothis b{color:#fff}
+.figs{display:flex;flex-wrap:wrap;gap:24px;margin-top:22px}
+.figs div{font-size:14px;color:#c4cfea;max-width:160px}
+.figs strong{display:block;font:800 34px/1 "Red Hat Display",sans-serif;color:#fff;margin-bottom:4px}
+.board{background:var(--panel);color:var(--ink);border-radius:16px;padding:18px}
+.board h3{font-size:19px}
+.board p.note{color:var(--soft)}
+.gr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) 38px;gap:10px;align-items:center;padding:5px 0;border-top:1px solid var(--line);font-size:14px}
+.gr a{color:var(--ink);text-decoration:none;font-weight:600}
+.gr a:hover{text-decoration:underline}
+.gr .bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.gr .bar i{display:block;height:100%}
+.gr b{font:800 15px "Red Hat Display",sans-serif;text-align:right}
+.note{font-size:13.5px;color:var(--soft)}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:6px max(5vw,16px);white-space:nowrap}
+@media(max-width:900px){nav.scroll{position:static}}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+nav a{display:inline-block;padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14.5px}
+nav a:hover,nav a:focus-visible{background:var(--magSoft);outline:none}
+section{border-bottom:1px solid var(--line)}
+.lead{font-size:18px;color:var(--soft);max-width:76ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p:last-child{margin-bottom:0}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Red Hat Display",sans-serif;font-size:14px;color:var(--soft)}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700}
+.crit{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.5vw,28px);margin-bottom:18px}
+.crit header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-bottom:12px}
+.crit header h3{margin:0;flex:1 1 260px}
+.grade{font:800 26px/1 "Red Hat Display",sans-serif;border-radius:10px;padding:8px 12px;color:#fff}
+.quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 26px}
+@media(max-width:760px){.quad{grid-template-columns:minmax(0,1fr)}}
+.quad h4{font-size:15px}
+.quad p{font-size:15.5px;margin:0}
+.h-ok{color:var(--lo)}.h-bad{color:var(--mag)}.h-fix{color:var(--blue)}.h-q{color:var(--md)}
+.mix{display:grid;gap:16px;margin:18px 0 8px}
+.mrow h4{margin:0 0 6px;font-size:16px}
+.mrow h4 span{font-weight:500;color:var(--soft)}
+.stackbar{display:flex;height:40px;border-radius:8px;overflow:hidden;background:var(--line)}
+.stackbar div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;padding:0 4px}
+.seg-seat{background:#e0115f}.seg-sub{background:#2d56c9}.seg-file{background:#6b7896}.seg-train{background:#0b8a7a}.seg-acct{background:#2d56c9}
+.legendrow{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:4px}
+.legendrow span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.timeline{display:grid;gap:14px}
+.phase{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.phase .yr{font:800 26px/1.05 "Red Hat Display",sans-serif;color:var(--mag)}
+@media(max-width:640px){.phase{grid-template-columns:minmax(0,1fr)}}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.steps li::before{content:counter(s);font:800 30px/1 "Red Hat Display",sans-serif;color:var(--mag)}
+.steps b{display:block}
+ul.tight{padding-left:20px;margin:0}
+ul.tight li{margin-bottom:8px}
+footer{font-size:14.5px;color:var(--soft)}
+footer li{margin-bottom:6px}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--soft)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap grid">
+  <div>
+   <div class="kicker">Critique of "Q3 Global Master Business Strategy &amp; Claude Implementation Blueprint," v1.0, Dec 18, 2026 · 28 pages</div>
+   <h1>Keep the discipline, change the product: sell documentation integrity and dedicated seats, not offshore estimates.</h1>
+   <p>The blueprint has unusually strong governance, honest math and sound legal boundaries. Its central weakness is timing. It was built around drafting estimates as the scarce labor, just as Verisk began bundling AI that drafts estimates and sketches for free into Xactimate Professional. Most of its revenue still resets to zero every month.</p>
+   <ul class="dothis">
+    <li><b>Correct:</b> make recurring revenue (dedicated coordinator seats and a File Readiness subscription) the core, and per-file estimates the overflow.</li>
+    <li><b>Add:</b> AI-era cyber defenses, photo and data provenance checks, and a channel to private-equity roll-ups and franchise networks.</li>
+    <li><b>Fix now:</b> Xactimate belongs to Verisk, not Cotality. Budget the license, about $350 a month, before the first paid QA work.</li>
+   </ul>
+   <div class="figs">
+    <div><strong>20%</strong>recurring share of revenue in the blueprint's scale case</div>
+    <div><strong>~70%</strong>recurring share in the corrected model</div>
+    <div><strong>B</strong>overall grade across 20 sections</div>
+   </div>
+  </div>
+  <div class="board" aria-label="Section report card">
+   <h3>Report card, section by section</h3>
+   <div id="card"></div>
+   <p class="note" style="margin:10px 0 0">Grades weigh accuracy as of December 2026, completeness, how well the section supports recurring income, and readiness for 2027 risks. Click a row to jump to its critique.</p>
+  </div>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#method">Method</a><a href="#outdated">Outdated, corrected</a><a href="#strengths">Strengths</a><a href="#critique">Line-by-line critique</a><a href="#residual">Residual income model</a><a href="#forces">2027 forces</a><a href="#decade">10-year outlook</a><a href="#cyber">Cyber defense</a><a href="#challenge">Challenges</a><a href="#plan">Revised 90 days</a><a href="#wave2">Wave two</a><a href="#sources">Sources</a>
+</nav>
+
+<section class="band" id="method">
+ <div class="wrap cols">
+  <div>
+   <h2>How this review was done</h2>
+   <p>I read all 28 pages, including the contents, eighteen numbered sections and three appendices, and treated each as a claim to be tested rather than a conclusion to be accepted. Every number in the unit-economics tables was recalculated by hand, and all of the totals are arithmetically correct. I then checked the plan's assumptions against current public sources from 2025 and 2026: Verisk's product announcements, Swiss Re's catastrophe research, the FBI's 2025 Internet Crime Report, Texas statutes and recent legal alerts, and industry consolidation trackers. Where a source is a vendor or a sell-side advisor with a commercial interest, I say so, because that affects how much weight it deserves. Projections beyond 2026 are my own reasoned estimates, clearly labeled, not forecasts from a named authority.</p>
+  </div>
+  <div class="card">
+   <h3>What the blueprint is</h3>
+   <p>Q3 Global is a Texas LLC formed in 2021 that plans to become a U.S.-managed back-office company for restoration contractors. It would offer estimating, supplement preparation, job-file documentation, quality control and overflow capacity. Delivery is asset-light: Q3 owns the customer relationship, sets standards and does final review, while vetted subcontractors, possibly overseas, do the production. The founder brings about six years of property and auto claims experience, works part-time, has zero starting capital, a $100–$300 monthly marketing budget, an inactive Xactimate license and a goal of $10,000 a month in personal take-home income. The document doubles as a reference for configuring Claude as the company's supervised operating copilot.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="outdated">
+ <div class="wrap">
+  <h2>Outdated or incorrect information, and what replaces it</h2>
+  <p class="lead">Most of the blueprint is current as of its date. The items below are wrong, already superseded, or about to be overtaken by changes announced for 2027. Each correction is what I'd write into version 1.1. The two that matter most are the Xactimate ownership error, which would embarrass Q3 in front of any experienced contractor, and the shift in what estimate drafting is worth now that AI does much of it. The legal and cyber items are newer than the plan's research and carry real penalties if ignored.</p>
+  <div class="tbl"><table class="stack">
+   <thead><tr><th>Topic</th><th>What the blueprint says</th><th>What's true now</th><th>Correction</th></tr></thead>
+   <tbody id="outRows"></tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band" id="strengths">
+ <div class="wrap">
+  <h2>The blueprint's high-value qualities, worth keeping in every version</h2>
+  <p class="lead">This is a better-governed plan than most funded startups write. Its biggest asset is intellectual honesty: it labels assumptions, sets proof gates, and refuses to confuse activity with progress. Those habits are hard to teach and easy to lose as a company grows. They also make the plan attractive to a future acquirer, because a buyer pays more for documented, auditable processes. The ten strengths below should be preserved as the plan is rewritten.</p>
+  <div class="cols" id="strList"></div>
+ </div>
+</section>
+
+<section class="band" id="critique">
+ <div class="wrap">
+  <h2>Line-by-line critique of every section</h2>
+  <p class="lead">Each section gets four parts: what works, what's weak or outdated, the correction, and a challenge, meaning an idea the section could have pushed further. Grades are relative to what a disciplined founder can reach in 2027, not to perfection. Strong sections still get challenges, because good can become excellent. Weak sections are mostly weak because the world changed after the research behind them was done, not because the thinking was careless. Use the report card at the top to jump straight to any section.</p>
+  <div id="critList"></div>
+ </div>
+</section>
+
+<section class="band" id="residual">
+ <div class="wrap">
+  <h2>The corrected revenue model: about 70% recurring instead of 20%</h2>
+  <p class="lead">Residual income comes from contracts that renew without being resold every month. The blueprint's scale scenario earns about $7,485 of $37,485 from account fees, so roughly four-fifths of revenue disappears if files stop arriving. The corrected model keeps per-file work as overflow but rests the business on two recurring engines: dedicated, AI-augmented documentation coordinator seats, and a File Readiness subscription that checks every job file before it goes to the carrier. Seats sell well to platforms and franchisees who want predictable capacity, and subscriptions sell to owner-led shops who want fewer rejected files. Every price below is a planning estimate to test in discovery, not a market quote.</p>
+  <div class="card">
+   <h3>Revenue mix, per month</h3>
+   <div class="mix" id="mix"></div>
+   <div class="legendrow"><span style="--c:#e0115f">Dedicated seats</span><span style="--c:#2d56c9">Subscriptions or account fees</span><span style="--c:#6b7896">Per-file work</span><span style="--c:#0b8a7a">Training and SOP licensing</span></div>
+  </div>
+  <div class="cols" style="margin-top:18px">
+   <div>
+    <h3>Corrected monthly model</h3>
+    <div class="tbl"><table>
+     <thead><tr><th>Engine</th><th class="num">Month 12</th><th class="num">Month 24</th></tr></thead>
+     <tbody id="modelRows"></tbody>
+    </table></div>
+    <p class="note" style="margin-top:8px">Assumptions: seats at $2,600 a month with a vendor cost of $1,600; File Readiness at $399 a month with $120 of AI and reviewer cost; overflow files at $225 with $135 direct cost (including processing, rework and license allocation); fixed overhead covers Xactimate, insurance, software, accounting and marketing.</p>
+   </div>
+   <div class="card">
+    <h3>Why this reaches the $10,000 goal more safely</h3>
+    <p>At month 24 the corrected model produces about $19,900 a month in operating profit, inside the blueprint's own $17,000–$20,000 hurdle for $10,000 of take-home pay. Roughly $16,975 of the $23,375 contribution recurs automatically, so a slow storm season dents income instead of erasing it. Seats move quality control to the vendor's trained team lead, leaving the founder to do sales, sampling audits and account reviews, which fits a part-time schedule far better than checking 160 files a month. Subscriptions are priced per location, so growth with platforms and franchisees compounds instead of requiring a new sale for every file. Restoration companies with recurring revenue sell at the higher end of the roughly 3–6× EBITDA range advisers cite, which serves the founder's acquisition goal.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="forces">
+ <div class="wrap">
+  <h2>Four forces that shape 2027 for Q3 Global</h2>
+  <p class="lead">These are the outside conditions the blueprint mostly leaves out. Each one changes what customers buy and how Q3 should protect itself. AI growth changes what work is valuable, climate volatility changes how steady demand is, cyber attacks change what trust costs, and the global economy changes who supplies the labor. Together they argue for recurring contracts, strong security and a review-and-verify role rather than a type-it-up role. The figures come from the sources listed at the end of this report.</p>
+  <div class="cols" id="forceList"></div>
+ </div>
+</section>
+
+<section class="band" id="decade">
+ <div class="wrap">
+  <h2>The next ten years: value moves from producing estimates to proving them</h2>
+  <p class="lead">This is my projection, built from the 2025–2026 trends above. The direction is clear even though the timing is uncertain. Each phase names what Q3 should be selling at that point. The common thread is that machines will produce more of the paperwork, so the value shifts to checking it, standing behind it and keeping it secure. Firms that only sell labor get squeezed at every step. Firms that own a method, recurring contracts and data become worth acquiring.</p>
+  <div class="timeline" id="timeline"></div>
+ </div>
+</section>
+
+<section class="band" id="cyber">
+ <div class="wrap">
+  <h2>AI-era cyber defense: a small checklist that protects the whole business</h2>
+  <p class="lead">Restoration back-office work moves exactly what criminals want: homeowner identities, policy numbers, photos of home interiors, insurance checks and wire instructions. AI makes phishing emails flawless, clones voices from a few seconds of audio, and, as Anthropic reported in November 2025, can carry out most of an intrusion campaign with little human help. An offshore production model adds people, devices and countries to the attack surface. None of that is a reason to avoid the model. It is a reason to make security a selling point. The controls below cost little for a small company and belong in the first 30 days.</p>
+  <div class="tbl"><table class="stack">
+   <thead><tr><th>Control</th><th>Defends against</th><th>Typical cost (about)</th></tr></thead>
+   <tbody id="cyberRows"></tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band" id="challenge">
+ <div class="wrap">
+  <h2>Where the blueprint could have gone further</h2>
+  <p class="lead">These challenges go beyond fixing errors. They're ideas the plan never considered, or considered too briefly, and each could become a competitive advantage or a new recurring revenue line. Not all of them belong in the first 90 days, but each belongs in the decision register as an open question with a review date. The strongest are the platform channel, provenance checks and licensing the internal Claude system as software. Together they turn Q3 from a labor intermediary into a company that owns a method. That shift is what makes residual income durable and the business saleable.</p>
+  <div class="cols" id="chList"></div>
+ </div>
+</section>
+
+<section class="band" id="plan">
+ <div class="wrap">
+  <h2>Revised 90-day plan: recurring revenue by day 45</h2>
+  <p class="lead">The original roadmap delays paid work to day 36 and recurring revenue to day 90 as a stretch goal. Running legal, insurance and security in parallel from day one, and leading with a service that needs neither Xactimate nor supplement work, pulls cash forward without adding risk. Dates assume a start on January 4, 2027, and should shift if work begins later. Every step keeps the blueprint's proof gates. Only the order and the offer change.</p>
+  <ol class="steps" id="planList"></ol>
+ </div>
+</section>
+
+<section class="band" id="wave2">
+ <div class="wrap cols">
+  <div>
+   <h2>Ready for wave two of research</h2>
+   <p>This critique closes the review stage. The open questions below are the ones that research, not reasoning, has to answer, and they're ranked by how much each answer could change the plan. Several need primary evidence that only the founder can collect, such as discovery calls and vendor quotes. Others need deeper desk research on Texas law, carrier programs and platform buying behavior. Send me your next-step instructions and I'll build the second wave on this list.</p>
+  </div>
+  <div class="card"><ul class="tight" id="w2List"></ul></div>
+ </div>
+</section>
+
+<footer class="band" id="sources">
+ <div class="wrap">
+  <h3>Sources and caveats</h3>
+  <ul id="srcList"></ul>
+  <p>This critique is a business analysis, not legal, tax or insurance advice. Confirm Texas legal questions with a licensed attorney and tax questions with a CPA. Prices are planning estimates as of December 2026.</p>
+ </div>
+</footer>
+
+<script>
+{
+const gColor=g=>g.startsWith('A')?'#2f6b2a':g.startsWith('B')?'#2d56c9':'#e0115f';
+const gNum={"A":95,"A-":90,"B+":87,"B":83,"B-":80,"C+":77,"C":73};
+
+const C=[
+["cover","Cover and document control","A-",
+"The cover states purpose, current founder decisions and constraints in one place, which is exactly what both an AI copilot and a future buyer need first. The document-control note, which promises to label conflicts instead of silently treating assumptions as facts, is a mature governance choice that most small-business plans lack.",
+"It lists a version number but no change log, owner or next review date, so the document will drift as decisions change. The name \"Q3\" collides with the universal shorthand for a third quarter, which hurts web search, confuses financial reporting and can look like a calendar reference in a cold email.",
+"Add a one-line change log and a monthly review date. Use a full external name such as \"Q3 Global Restoration Services\" and match it to the domain, email and Google Business Profile.",
+"The cover could also state the single metric that matters most this quarter. A north-star figure such as monthly recurring contribution would focus every later section on residual income."],
+["s1","1. Executive summary and strategic thesis","B+",
+"The core thesis, to sell reliable capacity, organized documentation and predictable handoffs rather than cheap offshore labor, is the strongest idea in the document and it will age well. An asset-light structure with U.S. ownership of the customer is right for a founder with no capital. The governing principles, such as arguing both for and against every recommendation, are rare discipline.",
+"The objective still puts estimating production first, and that is the deliverable AI is commoditizing fastest. Verisk's XactAI, included at no extra cost with Xactimate Professional, drafts estimates from a plain-language job description, and Sketch Scan builds floor plans from a LiDAR walk-through. The five strategic outcomes have no numbers or dates attached.",
+"Reframe the objective: Q3 sells documentation integrity and dedicated, AI-augmented back-office capacity on monthly contracts, and estimate drafting is a feature inside that. Attach a number and date to each outcome, such as 60% of revenue recurring by month 12 and 70% by month 24.",
+"The summary never answers why a contractor would pick Q3 over its own XactAI seat plus an inexpensive virtual assistant. That one-sentence answer is the real thesis, and it should open the document."],
+["s2","2. Strategic decisions: source of truth","A-",
+"A decision register with status notes is excellent practice, because it stops the plan from quietly changing. Every decision has a stated implication, which makes the plan auditable. The sequencing rule, to start with one deliverable that is legally clear, operationally deliverable and paid for by a specific buyer, is textbook and correct.",
+"Two decisions are now stale or under-specified. Leaving Xactimate inactive made sense when drafting was offshore, but the license is now the tool for checking AI-drafted and vendor-drafted files, and Verisk plans to merge Standard and Professional into one license in January 2027. Most importantly, there's no decision on the revenue model, per-file versus recurring, which drives residual income more than anything else.",
+"Add three decision rows. Revenue model: recurring first. Xactimate: activate one Professional license, about $350 a month or $2,390–$2,690 a year, before the first paid QA job. Security baseline: multi-factor sign-in and a vendor questionnaire before any customer file moves.",
+"Every decision should carry an expiry or review date. The \"zero capital\" decision, for example, should be revisited once the first $5,000 of cash is collected."],
+["s3","3. Market positioning and ideal customer","B",
+"The positioning carefully avoids implying insurance recovery or guaranteed settlements, which is wise under Texas law. The customer profile table asks for evidence, not just labels, and lists clear reasons to rule a prospect out. The eight discovery questions are genuinely strong because they ask about the last real project rather than opinions.",
+"The profile misses the most important buyer segment of 2026: private-equity restoration platforms and franchise systems. Advisers name BluSky, ATI Restoration, FirstOnSite, BELFOR and Interstate as active consolidators of regional operators, and each acquisition creates a need for standardized documentation. Small owner-led shops are the slowest to pay and the most likely to adopt XactAI themselves, and a DFW-only focus overlooks that back-office delivery is location-independent even if early selling is local.",
+"Run two customer profiles in parallel. Profile A is owner-led contractors with 5–20 staff in Dallas–Fort Worth, for quick pilots. Profile B is acquisitive platforms and multi-unit franchisees, for seat contracts. Add a technology-fit signal: already uses Xactimate plus a documentation app such as CompanyCam, Encircle or DocuSketch.",
+"Fifteen discovery conversations is a good floor, but the section never says what result would end the idea. Set a kill threshold, for example fewer than 5 of 15 willing to pay $300 or more a month to cut documentation rework."],
+["s4","4. Service portfolio and launch sequence","C+",
+"Each service has a precise scope boundary that protects Q3 legally. Leading with an administrative file-completeness service that doesn't need Xactimate is a smart, low-capital way in. Holding the overflow desk until real volume data exists is prudent.",
+"This is the most outdated section. The portfolio assumes drafting the estimate is the scarce labor, but AI estimate drafting, automated sketches and photo labeling are cutting that labor quickly, and prices will follow. Supplements stay legally sensitive: Texas Insurance Code §4102.163 bars a contractor from acting as a public adjuster on property it services, and a third party preparing advocacy-style supplement packages for that contractor sits close to that line.",
+"Re-sequence the services: (1) a File Readiness subscription, an AI-plus-human completeness and consistency review before submission; (2) dedicated documentation coordinator seats; (3) QA and correction of contractor- or AI-drafted estimates; (4) overflow estimate drafting; and (5) supplement documentation only after Texas counsel approves exact scripts.",
+"The plan never mentions photo and data provenance. In a March 2026 Verisk study, 76% of insurers said AI-altered claim submissions had grown more sophisticated, and carriers are adding automated image screening. Checking that each photo's timestamp, location and capture chain is intact is a defensible service that AI raises demand for rather than replaces."],
+["s5","5. International production vendors","B",
+"The request-for-proposal checklist is unusually thorough. It covers file ownership, no training of AI models on customer data, export rights and non-circumvention. The weighted scorecard, with accuracy at 25% and blind sample audits, is how professional procurement teams work, and treating named firms as leads rather than endorsements is the right humility.",
+"The vendor model assumes per-file offshore drafting stays cheap, stable and relevant. The Philippine outsourcing sector, about 1.89 million workers in 2025, is itself under AI pressure, with estimates of up to a million exposed roles by 2030, so vendor pricing, staffing and quality will be volatile. Data security at a 10% weight is too low for a period of AI-assisted intrusion and email fraud.",
+"Raise data security to 20% and add the vendor's AI tooling and data-handling policy as a scored criterion. Ask every vendor to quote both per-file and dedicated-seat pricing. Require vendor staff to work in Q3-controlled accounts with multi-factor sign-in, so Q3 can revoke access in minutes.",
+"Why only the Philippines and India? Nearshore teams in Mexico or Colombia overlap U.S. business hours and can join live calls with contractors, which matters more as speed becomes the main differentiator."],
+["s6","6. Pricing and unit economics","C+",
+"The arithmetic is right: I recalculated every table and all of the totals hold. Labeling prices as hypotheses and adding cash rules, such as requiring prepayment and never offering 30-day terms while paying vendors upfront, is excellent. Keeping account fees separate from per-file fees shows awareness of double-billing risk.",
+"Recurring revenue is only about 20% of the scale scenario, $7,485 of $37,485, so most income starts again at zero every month. Direct cost leaves out card or ACH processing (about 3%), the Xactimate license, rework, bad debt and an insurance allocation, which together cut contribution from about $105 to roughly $85 per file. Per-file prices of $175–$350 will likely fall as AI drafting spreads; my projection is a 20–40% decline for basic residential estimates by 2029.",
+"Make seats and subscriptions the core and per-file work the overflow. Planning ranges to test: dedicated coordinator seats at about $2,400–$3,200 a month against a vendor cost of about $1,400–$2,100; File Readiness at $299–$599 per location per month with a job allowance; and per-file overflow at $150–$300 by complexity.",
+"There's no price for speed. Contractors value same-day turnaround more than low cost, so a rush tier at 40–60% above standard is margin the plan leaves on the table."],
+["s7","7. The $10,000 monthly income goal","B",
+"Separating take-home pay from revenue is the single most important financial point in the document. The 12–24 month horizon is honest rather than hype. The capacity math, six to eight files a day at 120–160 files a month, correctly shows that a solo part-time founder can't do it alone.",
+"The milestone path counts accounts without defining their size, so 15 accounts could mean $5,000 or $40,000 a month. It assumes income grows through more files, which ties the founder's pay to volume and to quality-control hours. It doesn't consider an S-corporation election, which can change take-home pay materially once profit is steady.",
+"Track milestones in monthly recurring contribution instead: about $3,000 by month 4, $8,000 by month 9, $14,000 by month 15 and $20,000 by month 24. Ask a CPA to model an S-corporation election once profit passes roughly $40,000–$60,000 a year.",
+"What happens in a quiet storm year? Insured catastrophe losses in the first half of 2026 ran about 16% below the 10-year average, after $107 billion in 2025. The plan needs a slow-season floor paid for by subscriptions."],
+["s8","8. Marketing, prospecting and partners","B",
+"Six channels with defined roles beat one channel and hope. Buying signals are treated as hypotheses with expiry dates and validation questions, which prevents embarrassing outreach. Unknown data scores zero instead of optimistic points, which is exactly right.",
+"Every channel targets small U.S. contractors; none reaches private-equity platforms, franchise systems, third-party administrators or software partners. The 100-prospect mix is all contractors and ignores the software ecosystems where buyers already gather. Beyond one weekly topic, there's no content or community engine.",
+"Add a seventh channel: platforms and software partners, such as franchise operations directors, roll-up integration leads and documentation-app partner directories. Re-split the first 100 prospects into 60 owner-led contractors, 20 franchisees, 10 platform regional leaders and 10 software or channel partners.",
+"The plan has no free tool. A public job-file readiness score that rates a sample file in five minutes would generate inbound leads for years at almost no cost."],
+["s9","9. AI prospecting and human sales","B+",
+"The nine-step workflow, with human approval before any contact, is the right way to govern AI in sales. Pipeline stages have exit conditions, which most small-business CRMs lack. The outreach template is honest, short and free of hype.",
+"Compliance is described only generically. Since September 1, 2025, Texas SB 140 has applied the state's telemarketing registration law to marketing texts, and the Texas Responsible AI Governance Act has applied to AI use since January 1, 2026. The subject line is generic and will underperform, and no follow-up cadence is defined.",
+"Use email and LinkedIn first. Send marketing texts only to current or former customers, or after registration and counsel review. Follow a four-touch, 14-day cadence where every touch carries a specific insight, such as three things carriers' AI flags in water-loss files.",
+"Could Claude prepare a one-page file-readiness teardown of a synthetic sample for each top-20 prospect? Offering value before asking for time converts far better."],
+["s10","10. Marketing partners and the $100–$300 budget","B-",
+"Refusing paid ads and agency retainers before proof protects scarce cash. The $250 budget is itemized line by line. Vetting agencies for B2B restoration experience is the right filter.",
+"The agency names (Ascendly, Kinetic Curve, DemandStream Digital, CL Creative, Lead Gear) are unverified carry-overs from earlier chats and add noise. The budget funds freelance design but nothing for the highest-return channel in this niche, in-person trade presence through local Restoration Industry Association chapters and distributor counter days. Nothing is set aside for the Xactimate license, which is now a prerequisite for QA work.",
+"Drop unverified agencies until one submits a written proposal. Re-split $250: $0 for prospecting tools on free tiers, $25 email and domain, $50 events or distributor breakfasts, $75 toward the Xactimate reserve, $50 for LinkedIn Sales Navigator only during outreach sprints, and $50 contingency.",
+"Partnerships can be paid in value instead of cash. Distributors and drying-equipment reps would hand customers a co-branded documentation checklist that carries Q3's name."],
+["s11","11. Operating model and delivery procedure","B+",
+"The eight-step job workflow and quality checklist, especially \"no invented measurements or observations,\" are excellent and convert directly into standard operating procedures. Refusing to promise 24-hour turnaround before measuring is mature. The warning about classifying workers as contractors is correct.",
+"The workflow has no AI step, so it misses the productivity gain that makes the margins work. There's no check of photo metadata or file integrity. Capacity is discussed but never quantified per seat or per reviewer.",
+"Insert an AI pre-check after intake, where Claude reviews completeness against the checklist and flags gaps, and keep human sign-off before delivery. Set and measure a reviewer capacity standard in the pilot, starting with a hypothesis of one trained U.S. reviewer per 150–250 files a month.",
+"Each delivery could include a one-page defensibility summary that explains why each major line item is supported. That is what desk adjusters and carriers' review software look for."],
+["s12","12. Legal, insurance and data security","B-",
+"Service boundaries are crisp: no coverage decisions, no claim negotiation, no technical certification. Verifying the LLC before spending is correct. The data minimums, such as written authorization before offshore access and no shared Xactimate logins, are solid.",
+"Security is written for pre-AI threats. In 2025 the FBI's Internet Crime Complaint Center recorded about $20.9 billion in reported losses, about $3 billion from business email compromise, and more than 22,000 complaints referencing AI. Restoration payments, including insurance checks, deposits and vendor wires, are prime targets. There's no incident response plan, no AI usage policy and no mention of the Texas Responsible AI Governance Act.",
+"Add multi-factor sign-in or passkeys on every account, call-back verification for any change to bank details, and a spoken code word for voice approvals to defeat cloned voices. Write an AI usage policy: no customer personal data in AI tools without business data terms, and treat uploaded documents as untrusted input that may hide instructions. Add a one-page incident response plan and cyber insurance.",
+"Book a one-hour consult with a Texas insurance-law attorney focused only on Chapter 4102 and supplement work before any supplement offer is marketed. It costs a few hundred dollars and removes the plan's biggest legal unknown."],
+["s13","13. Claude / Claude Code implementation","A-",
+"This is the most forward-looking section. Agent roles with forbidden actions, human approval gates and a decision register reflect current best practice. The staged build, from a static knowledge base to a manual CRM, a supervised researcher, copilots and finally integrations, is exactly how to avoid automating chaos.",
+"It doesn't use what's now available. Verisk has announced its insurance analytics are reachable in Claude through MCP connectors, and HubSpot offers a connector too, so integrations can come sooner and with tighter permissions. It also lacks evaluation: nothing measures whether the AI completeness check is actually right.",
+"Build a golden set of 30 synthetic job files with known defects, and measure the AI pre-check's catch rate before it touches customer files. Add prompt-injection handling: agents treat documents as data and never follow instructions found inside them.",
+"The Claude system could become a product in its own right. The file-readiness engine Q3 builds for itself could later be licensed to franchise systems as software, a residual-income line the plan never mentions."],
+["s14","14. 90-day execution roadmap","B",
+"Each window is gated by outputs, not just dates. Weekly hours, 14 in total, are realistic and allocated by activity. The note that dates shift if execution starts later is honest.",
+"Paid work starts on day 36 at the earliest, and recurring revenue arrives at day 90 only as a stretch goal, which is slow for a plan with no capital. Legal review, insurance and the Xactimate license all land in days 22–50 and will bottleneck together. There's no deadline for a marketing asset.",
+"Sell a File Readiness pilot, which needs neither Xactimate nor supplements, from about day 15 using a synthetic sample. Start legal, insurance and security work in parallel on day one. Aim for the first recurring subscription by day 45 and the first dedicated seat by day 75.",
+"Add a pre-mortem at day 30: list why the plan would fail by day 90, then fix the top two causes."],
+["s15","15. KPI dashboard and decision gates","B+",
+"The KPIs include compliance zeros, such as zero unauthorized sends and zero opt-out violations, which is rare and admirable. Contribution margin and rework rate are measured before targets are set. The weekly review questions are actionable.",
+"There are no recurring-revenue metrics such as monthly recurring revenue, retention or churn. There's no cash-conversion metric such as days to collect. There's no security metric.",
+"Add monthly recurring contribution, recurring share of revenue (target 60–70%), customer churn, days to cash (target under 10), multi-factor coverage (target 100%) and a quarterly phishing-test pass rate.",
+"The dashboard could be a live page built with Claude and fed from the CRM rather than a spreadsheet, so it actually gets looked at every week."],
+["s16","16. Risk register and pivot triggers","B-",
+"The ten listed risks are real and each has a control. The stop and pivot triggers are explicit, which few founders write down. Customer refusal of offshore access has a domestic fallback.",
+"The largest outside risks are missing: AI commoditizing estimate production, year-to-year swings in catastrophe volume, and AI-enabled cyber fraud. Dependence on Verisk's pricing, licensing and terms isn't listed. Neither is a vendor collapsing or raising prices suddenly.",
+"Add those five risks with an owner and a trigger each. For example: if the local price of a basic estimate falls below $150, shift capacity to QA and seats.",
+"Rate each risk by likelihood and impact on a simple 1–5 grid so effort goes to the top three, not to all ten equally."],
+["s17","17. Research leads and reference links","C",
+"Listing primary government sources, such as the Texas Secretary of State, the Comptroller and the Department of Insurance, is good diligence. The disclaimer that prices are time-sensitive is correct.",
+"One link is wrong: Xactimate belongs to Verisk through its Xactware business, not to Cotality. Cotality, the new name of CoreLogic, sells the competing Claims Estimate, formerly Symbility. Vendor prices, such as Restimate from about $100 and Redefined Restoration at $150 or 1%, come from undated prior research, and the list has no legal, industry, AI or cyber sources.",
+"Point the Xactimate link to Verisk or Xactware, and date every reference. Add Texas Insurance Code Chapter 4102, the Department of Insurance's contractor guidance, Texas SB 140, the Texas Responsible AI Governance Act, the FBI's 2025 Internet Crime Report, Swiss Re's sigma 1/2026 and Verisk's XactAI pages.",
+"Keep a sources register inside the Claude project with a last-verified date on each item, so stale facts are flagged automatically."],
+["s18","18. Immediate founder action list","B+",
+"Twelve concrete actions in a sensible order, starting with verifying the LLC, is the right foundation. The closing warning against buying software, hiring staff, signing retainers or building autonomous agents before a repeatable paid workflow exists is wise.",
+"The list leaves out security setup, the Xactimate decision and a recurring offer. Sending the RFP to Opterra PH and two others keeps the outdated per-file framing.",
+"Insert these actions: set up multi-factor sign-in and business email in days 1–3; draft the File Readiness subscription offer by day 5; ask vendors for seat pricing alongside per-file pricing; book the Chapter 4102 legal consult.",
+"Give each action a due date. Undated actions drift."],
+["app","Appendices A–C: RFP, discovery template, known unknowns","B",
+"The RFP email is professional and complete. The discovery template mirrors the CRM fields, so data flows straight into the pipeline. The known-unknowns table is a model of intellectual honesty.",
+"The RFP asks only for per-file pricing, not seat pricing, and doesn't ask about the vendor's AI use or security certifications. The discovery template has no question about current software such as XactAI or documentation apps. The known-unknowns lack owners and due dates.",
+"Add those questions, and give each unknown an owner and a date.",
+"Two appendices are missing: a customer agreement outline (Appendix D) and a one-page incident response plan (Appendix E)."]
+];
+
+const OUT=[
+["Who owns Xactimate","Links Xactimate to cotality.com","Xactimate is Verisk's (Xactware). Cotality, formerly CoreLogic, sells the competing Claims Estimate, formerly Symbility.","Fix the link and the vendor RFP wording; support both platforms where customers use Cotality."],
+["What estimate drafting is worth","Estimating production is the lead deliverable","XactAI, included with Xactimate Professional, drafts estimates from a plain-language job description, and Sketch Scan generates floor plans from a LiDAR scan.","Lead with QA, documentation integrity and seats; treat drafting as overflow."],
+["Xactimate status","Inactive; activate only if justified","Professional costs about $350 a month, or $2,390–$2,690 a year. Verisk plans a single unified license from January 2027.","Budget one license before the first paid QA job; confirm the 2027 license terms with Verisk."],
+["Outreach law","\"Follow applicable rules\" generically","Texas SB 140, effective September 1, 2025, extends telemarketing registration to marketing texts.","Email and LinkedIn first; text only existing or former customers unless registered and reviewed."],
+["AI law","Not mentioned","The Texas Responsible AI Governance Act took effect January 1, 2026.","Add an AI usage policy and a short annual review of AI uses with counsel."],
+["Cyber threat level","Basic data minimums","FBI IC3 2025: about $20.9 billion in losses, about $3 billion from business email compromise, more than 22,000 AI-related complaints.","Add the cyber control set in this report before any file moves offshore."],
+["Fraud and photos","Not mentioned","76% of insurers report more sophisticated AI-altered claim submissions (Verisk study, March 2026).","Add photo and metadata provenance checks to the File Readiness service."],
+["Vendor benchmarks","Restimate from about $100; Redefined Restoration $150 or 1% (undated)","Prices are moving as AI changes production costs.","Re-quote in January 2027 and treat any number older than 90 days as stale."],
+["Demand stability","Implied steady growth","Insured catastrophe losses were $107 billion in 2025, then about 16% below the 10-year average in the first half of 2026.","Fund the slow seasons with recurring subscriptions; don't hire for peak volume."],
+["Buyer landscape","Small and midsize independents","Private-equity platforms are rolling up regional operators.","Add platforms and franchisees as a second customer profile."],
+["Unit economics","$105 contribution per $250 file","Processing, license, rework and bad debt aren't counted.","Plan on about $85 per file (about 34%) until pilots prove otherwise."]
+];
+
+const STR=[
+["Evidence discipline","Every major claim is labeled as a fact, decision, assumption or unknown, and the document promises to flag conflicts instead of hiding them. This one habit prevents most startup failures, because founders usually die from believing their own assumptions. It also gives Claude a reliable way to reason about the business without inventing facts. Keep this labeling in every future version. Extend it with a last-verified date on each fact."],
+["Legal boundary awareness","The plan repeatedly refuses to touch coverage decisions, claim negotiation or technical certification. In Texas, where contractors can't act as public adjusters, that boundary is the difference between a business and a license violation. It also builds trust with carriers, who will see Q3 as a documentation partner rather than an adversary. The supplement line is correctly held behind attorney review. That caution should stay even when cash is tight."],
+["Cash discipline","Prepayment for new customers, no 30-day terms while vendors are paid upfront, separate cash buckets and tracking collected cash rather than billings are banker-grade rules. Many service companies go under with full order books because they finance their customers. These rules make a zero-capital launch possible. They also produce clean books, which a future buyer or lender will demand. Keep them non-negotiable."],
+["Human-in-the-loop AI","AI researches, scores and drafts; a human approves every message, price and file permission. That is the governance model regulators, carriers and enterprise customers increasingly expect. It also guards against AI-specific failures, such as hallucinated facts in outreach or prompt-injected instructions in documents. The forbidden-actions table is a ready-made policy. It can be shown to customers as proof of responsible AI use."],
+["Procurement rigor","The vendor RFP, weighted scorecard, blind sample audits and a pilot before any contract match how large companies buy services. File ownership, export rights and a ban on model training protect Q3's most valuable asset: customer trust. A primary and a backup vendor reduce dependence on a single supplier. This rigor makes it safe to use international production. It should now be extended to AI tools and seats."],
+["Honest income math","The plan says outright that $10,000 a month of take-home pay is not $10,000 of revenue, and it sets a $17,000–$20,000 operating-profit hurdle. It shows the volume needed and admits a solo founder can't produce it. That honesty prevents the most common side-business failure, which is high revenue with no profit. The 12–24 month horizon is realistic. All figures recalculate correctly."],
+["Acquisition mindset","The plan aims to build transferable value: repeatable processes, diversified customers, vendor redundancy, documented quality and clean financials. That is exactly what buyers in a consolidating industry pay for. Private-equity platforms buy companies whose processes run without the founder. Writing SOPs from day one makes a later sale far more likely. This mindset should shape every hiring and systems decision."],
+["Stop and pivot triggers","Six explicit triggers say when to stop, narrow or redesign a service. Few founders write down in advance what failure looks like. Pre-committed triggers remove emotion from hard decisions. They also save months of effort on offers the market rejects. Pair each trigger with a date and an owner."],
+["Founder-hours realism","The plan budgets 14 hours a week across six activities and admits that 120–160 files a month is not a solo workflow. Respecting the founder's limited hours prevents burnout and broken promises to customers. It points the business toward systems and delegation. It's also why the seat model fits well. Keep measuring founder hours per dollar of contribution."],
+["Discovery before selling","Fifteen structured conversations before setting prices, using real recent-project questions, is how professionals validate demand. Recording customers' exact words improves marketing copy later. Asking who approves pilots and what vendor requirements apply speeds up the eventual sale. This approach finds real pain instead of polite interest. It's the right first step in any version of the plan."]
+];
+
+const FORCES=[
+["AI growth","AI is moving from helping people write estimates to producing them. Verisk's XactAI now turns a plain-language job description into a structured estimate with line items and quantities, and Sketch Scan creates connected floor plans from a phone's LiDAR scan. Verisk says the bundle comes at no extra cost to Professional users and that a human reviews every output, which shows where the human work goes: review. Carriers are adding AI anomaly detection on their side, so contractor files will increasingly be read by machines first. Q3's edge is being the trusted human-plus-AI review layer between those two systems."],
+["Climate and catastrophe volatility","Swiss Re reports $107 billion of insured natural catastrophe losses in 2025, the sixth straight year over $100 billion, with severe convective storms such as hail at $51 billion. Secondary perils such as hail, flooding and wildfire made up a record 92% of losses, and Texas sits in the heart of hail country. Yet the first half of 2026 ran about 16% below the 10-year average, which shows how lumpy demand can be. A business paid only per file rises and falls with the weather. Recurring contracts and documentation of resilience upgrades help smooth that volatility."],
+["AI-enabled cyber attacks","The FBI's 2025 Internet Crime Report logged more than one million complaints and about $20.9 billion in losses, with business email compromise around $3 billion and more than 22,000 complaints referencing AI. In November 2025 Anthropic reported disrupting a state-sponsored campaign in which AI performed an estimated 80–90% of the intrusion work. For a back-office firm, the realistic threats are payment-redirection emails, cloned-voice approvals, stolen vendor logins and documents carrying hidden instructions to AI tools. Each is cheap to defend against early and expensive to recover from later. Strong, visible security becomes a sales advantage with platforms and carriers."],
+["Global economy and labor","Industry consolidation keeps raising the bar for documentation, as platforms standardize the operators they buy. The Philippine outsourcing sector, about 1.89 million workers in 2025, is growing but faces real AI disruption to entry-level roles, which will reshape offshore pricing and staffing. Tariffs and supply shocks since 2025 have made material prices more volatile, so price-list accuracy and supported line items matter more. Skilled construction and estimating labor remains scarce in the U.S. All of this favors a small firm that combines trained people, AI tools and strict process."]
+];
+
+const TL=[
+["2027","Adoption year","XactAI-style drafting becomes routine for contractors with Professional licenses, and the unified Xactimate license arrives in January. Carriers widen automated review and AI-altered photo screening. Texas's AI law and text-marketing rules are in force, and AI-assisted email fraud keeps growing. Q3 should land its first subscriptions and seats, prove a measurable drop in file rework, and publish its security practices. The winning message: fewer rejected files, faster approvals, a safer pair of hands."],
+["2028–2029","Commoditization","Basic residential estimate drafting becomes cheap, and per-file prices for simple jobs likely fall 20–40% (my projection). Photo- and scan-to-estimate tools reach small contractors, and carriers expect structured, verifiable data. Platforms standardize back-office work across their acquisitions and buy it as a managed service. Q3 should sell to platforms, license its readiness checklist, and add provenance verification. Revenue should be at least 70% recurring by the end of this phase."],
+["2030–2032","Straight-through claims","For small, simple losses, carriers increasingly pay automatically with little human review, which raises the stakes for documentation that is right the first time. Human work concentrates on complex, commercial and disputed losses. Secondary-peril catastrophes and insurance affordability pressure keep pushing toward resilience retrofits. Q3 can document fortified roofs and mitigation upgrades for discount programs, and serve commercial losses. Its proprietary data on what makes files succeed becomes a real asset."],
+["2033–2036","Agent-to-agent claims","Contractor-side and carrier-side AI agents exchange structured claim data directly, and the scarce goods become verified data, trust, and compliance. Back-office firms that only supply labor are squeezed out, while firms that own a method, data and relationships are acquired. Q3's exit options are a sale to a platform, a sale to a software or data company, or running as a profitable niche service. Each depends on recurring contracts, documented processes and clean books started in 2027. The habits in the blueprint are what make that outcome possible."]
+];
+
+const CY=[
+["Passkeys or multi-factor sign-in on email, CRM, banking, Xactimate and file storage","Account takeover, stolen vendor logins","$0–$8 per user per month (often included)"],
+["Password manager with shared vaults per client","Credential reuse, shared passwords","About $4–$8 per user per month"],
+["Call-back verification for any change to bank or payment details","Payment redirection and email fraud","$0 (policy)"],
+["Spoken code word for voice or video approvals","Cloned voices and deepfake video calls","$0 (policy)"],
+["Q3-controlled accounts for vendor staff, least privilege, per-client folders and access logs","Insider misuse, offshore exposure","Included in workspace tools"],
+["AI usage policy: business data terms, no personal data in consumer tools, documents treated as untrusted input","Data leaks, prompt injection","$0 (policy) plus a business AI plan"],
+["Device protection (endpoint detection) on every device that touches customer files","Malware, ransomware","About $5–$10 per device per month"],
+["Backups following the 3-2-1 rule, with one copy offline or immutable","Ransomware, accidental deletion","About $10–$30 per month"],
+["One-page incident response plan, practiced twice a year","Slow, chaotic response to a breach","$0–$500"],
+["Cyber liability insurance","Breach costs, notification, legal","About $1,000–$3,000 per year for a small firm"]
+];
+
+const CH=[
+["Sell to platforms, not only shops","Private-equity roll-ups and franchise systems need identical documentation across dozens of locations. One platform contract can equal 20 small customers. They pay reliably and value standardization over price."],
+["Make provenance a product","As insurers screen for AI-altered images, contractors need proof their photos are authentic and complete. Checking timestamps, locations and capture chains is work AI increases demand for. It also fits Q3's administrative, non-adjusting boundary."],
+["License the Claude system","The readiness engine Q3 builds for itself can become software licensed per location. Software revenue is the most residual income there is. It also raises the company's sale value."],
+["Price speed, not just files","A same-day tier at 40–60% above standard captures the value contractors care about most. Seats can include guaranteed response windows. Speed is easier to defend than low price."],
+["Train the workforce","Restoration companies struggle to train admin and documentation staff. A short certificate course for coordinators, onshore or offshore, is recurring cohort revenue. It also feeds Q3's own hiring pipeline."],
+["Resilience documentation","Fortified-roof and mitigation upgrades can qualify homeowners for insurance discounts in some programs. Documenting those upgrades is a growing need as climate losses rise. It adds non-catastrophe demand that smooths seasonality."],
+["Commercial and multifamily","Property managers face recurring water and fire losses across many units. They value documentation quality and reporting more than single-family owners. The work is less exposed to simple AI drafting."],
+["Nearshore option","Teams in Mexico or Colombia work U.S. hours and can join live calls. A blend of nearshore and offshore balances speed and cost. It also reduces dependence on one country's labor market."],
+["Security as a selling point","Publish a one-page security summary for prospects. Platforms and carriers increasingly ask vendors for one. Few small competitors can show one, so it differentiates Q3."],
+["A free lead magnet tool","A file-readiness scorecard that grades a sample file builds inbound demand. It shows the method in action. It captures prospects who aren't ready to buy yet."]
+];
+
+const PLAN=[
+["Days 1–7: Foundation","Verify the LLC with the Secretary of State and Comptroller; set up business email, passkeys or multi-factor sign-in and a password manager; write the AI usage policy; book the Texas Chapter 4102 consult and request insurance quotes."],
+["Days 8–15: Offer and proof asset","Write the File Readiness offer, with price, job allowance and exclusions. Build one synthetic job file and a readiness report showing what Q3 catches. Send the updated RFP asking for per-file and seat pricing."],
+["Days 8–30: Discovery","Hold 15 or more discovery calls split across owner-led shops, franchisees and platform leaders. Record exact pain language and willingness to pay. Apply the kill threshold: at least 5 of 15 must show real intent at $300 or more a month."],
+["Days 16–35: Paid pilots","Run two or three paid File Readiness pilots with prepayment. Activate one Xactimate Professional license once a pilot needs ESX review. Measure time, defects caught and rework avoided."],
+["Days 36–45: First recurring contract","Convert at least one pilot into a monthly subscription. Publish a short anonymized case study with customer permission. Finish the vendor seat pilot with blind sample scoring."],
+["Days 46–75: First dedicated seat","Offer a seat to the largest prospect, a franchisee or platform region. Write SOPs from real work. Add recurring-revenue and security metrics to the dashboard."],
+["Days 76–90: Decide","Review contribution margin, recurring share, cash days, rework rate and founder hours per dollar. Scale, narrow or pivot using the triggers, and update the decision register to version 1.1."]
+];
+
+const W2=[
+"Texas legal scope: exactly which supplement and documentation activities fall under Insurance Code Chapter 4102, and how to word scripts and contracts safely.",
+"Buyer evidence: willingness to pay for File Readiness subscriptions versus seats, by customer type, from 15+ discovery calls.",
+"Platform buying: how roll-ups and franchise systems purchase back-office services, who decides, and what security and insurance they require.",
+"Vendor economics: current per-file and per-seat quotes from at least three vendors, including nearshore, plus their AI and security practices.",
+"Xactimate 2027: unified license terms, XactAI capability limits, and whether customer licenses can be used by subcontractors.",
+"Carrier expectations: what carrier programs and desk reviewers flag most often in water, fire and roof files.",
+"Provenance tooling: which documentation apps capture verifiable metadata, and how Q3 can check it without overstepping into fraud determination.",
+"Unit economics: actual minutes per file with AI pre-checks, measured in pilots.",
+"Expansion states: licensing and adjusting laws in Oklahoma, Louisiana, Florida and Colorado before any multi-state selling."
+];
+
+const SRC=[
+["Verisk, XactAI product page and announcements","https://www.verisk.com/products/xactai/"],
+["Verisk newsroom, XactAI launch","https://www.verisk.com/company/newsroom/verisk-introduces-new-ai-tools-to-streamline-the-property-claims-experience/"],
+["Xactware, Xactimate product and pricing","https://www.xactware.com/home/products/xactimate.html"],
+["Cotality, Claims Estimate (formerly Symbility)","https://www.cotality.com/products/claims-estimate"],
+["Swiss Re Institute, sigma 1/2026 natural catastrophes","https://www.swissre.com/institute/research/sigma-research/sigma-2026-01-natcat-2025-wildfire-storm-risk/"],
+["Swiss Re, first-half 2026 natural catastrophe release","https://www.swissre.com/press-release/Rising-heat-growing-exposure-changing-hazards-benign-first-half-of-2026-masks-rising-natural-catastrophe-risk-finds-swiss-re-institute/f7d55896-a23e-43fa-9dd4-f6b17ed152e6"],
+["FBI IC3 2025 report coverage (Bitdefender summary)","https://www.bitdefender.com/en-us/blog/hotforsecurity/fbi-cybercrime-losses-21-billion-2025-ai"],
+["Anthropic, Disrupting the first reported AI-orchestrated cyber espionage campaign","https://www.anthropic.com/news/disrupting-AI-espionage"],
+["Texas Insurance Code Chapter 4102 (public adjusters)","https://statutes.capitol.texas.gov/Docs/IN/htm/IN.4102.htm"],
+["Texas Department of Insurance, Roofing and insurance: know the law","https://www.tdi.texas.gov/Consumer/storms/roofing-and-insurance-know-the-law.html"],
+["Texas Attorney General, Responsible AI Governance Act","https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights"],
+["Morgan Lewis, Texas telephone solicitation law now covers text messages (SB 140)","https://www.morganlewis.com/pubs/2025/09/texas-telephone-solicitation-law-now-covers-text-messages"],
+["Insurance Thought Leadership, Insurers combat AI-altered claim photos","https://www.insurancethoughtleadership.com/claims/insurers-combat-ai-altered-claim-photos"],
+["CT Acquisitions, Restoration PE roll-up tracker 2026 (sell-side adviser)","https://ctacquisitions.com/guides/restoration-disaster-recovery-pe-rollup-tracker-2026/"],
+["IBISWorld, US damage restoration services industry","https://www.ibisworld.com/united-states/market-research-reports/damage-restoration-services-industry/"],
+["Philstar, Philippines BPO sector grows despite AI fears (June 2026)","https://www.philstar.com/metro/2026/06/13/2534925/philippines-bpo-sector-grows-4-168m-despite-ai-fears"],
+["Manila Bulletin, World Bank: BPO faces AI disruption (Aug 2026)","https://mb.com.ph/2026/08/04/world-bank-ai-can-power-philippine-growthbut-bpo-faces-disruption"]
+];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+
+$('card').innerHTML=C.map(c=>`<div class="gr"><a href="#c-${c[0]}">${esc(c[1])}</a><div class="bar"><i style="width:${gNum[c[2]]}%;background:${gColor(c[2])}"></i></div><b style="color:${gColor(c[2])}">${c[2]}</b></div>`).join('');
+
+$('outRows').innerHTML=OUT.map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('');
+$('strList').innerHTML=STR.map((s,i)=>`<div class="card"><h3>${i+1}. ${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('');
+
+$('critList').innerHTML=C.map(c=>`<article class="crit" id="c-${c[0]}"><header><h3>${esc(c[1])}</h3><span class="grade" style="background:${gColor(c[2])}">${c[2]}</span></header>
+<div class="quad"><div><h4 class="h-ok">What works</h4><p>${esc(c[3])}</p></div><div><h4 class="h-bad">What's weak or outdated</h4><p>${esc(c[4])}</p></div><div><h4 class="h-fix">Correction</h4><p>${esc(c[5])}</p></div><div><h4 class="h-q">Challenge</h4><p>${esc(c[6])}</p></div></div></article>`).join('');
+
+const M12={seat:[6,2600,1600],sub:[15,399,120],file:[40,225,135],train:[1,1200,200],fixed:3000};
+const M24={seat:[10,2600,1600],sub:[25,399,120],file:[60,225,135],train:[1,1200,200],fixed:3500};
+const calc=m=>{const r={};let rev=0,con=0;for(const k of['seat','sub','file','train']){const [q,p,c]=m[k];r[k]=[q*p,q*(p-c)];rev+=q*p;con+=q*(p-c)}r.rev=rev;r.con=con;r.op=con-m.fixed;return r};
+const a=calc(M12),b=calc(M24);
+const rows=[["Dedicated seats (6 → 10)","seat"],["File Readiness subscriptions (15 → 25)","sub"],["Overflow files (40 → 60)","file"],["Training and SOP licensing","train"]];
+$('modelRows').innerHTML=rows.map(([l,k])=>`<tr><td>${l}<br><span class="note">revenue / contribution</span></td><td class="num">${money(a[k][0])}<br>${money(a[k][1])}</td><td class="num">${money(b[k][0])}<br>${money(b[k][1])}</td></tr>`).join('')
++`<tr class="tot"><td>Total revenue</td><td class="num">${money(a.rev)}</td><td class="num">${money(b.rev)}</td></tr>`
++`<tr><td>Total contribution</td><td class="num">${money(a.con)}</td><td class="num">${money(b.con)}</td></tr>`
++`<tr><td>Fixed overhead</td><td class="num">−${money(M12.fixed)}</td><td class="num">−${money(M24.fixed)}</td></tr>`
++`<tr class="tot"><td>Operating profit before owner taxes</td><td class="num">${money(a.op)}</td><td class="num">${money(b.op)}</td></tr>`
++`<tr><td>Recurring share of revenue</td><td class="num">${Math.round((a.seat[0]+a.sub[0])/a.rev*100)}%</td><td class="num">${Math.round((b.seat[0]+b.sub[0])/b.rev*100)}%</td></tr>`;
+
+const mixes=[
+["Blueprint scale case",`${money(37485)} revenue`,[["seg-acct",7485,"Account fees"],["seg-file",30000,"Per-file"]],37485],
+["Corrected, month 12",`${money(a.rev)} revenue`,[["seg-seat",a.seat[0],"Seats"],["seg-sub",a.sub[0],"Subs"],["seg-file",a.file[0],"Per-file"],["seg-train",a.train[0],""]],a.rev],
+["Corrected, month 24",`${money(b.rev)} revenue`,[["seg-seat",b.seat[0],"Seats"],["seg-sub",b.sub[0],"Subs"],["seg-file",b.file[0],"Per-file"],["seg-train",b.train[0],""]],b.rev]
+];
+$('mix').innerHTML=mixes.map(m=>`<div class="mrow"><h4>${m[0]} <span>· ${m[1]}</span></h4><div class="stackbar">${m[2].map(s=>{const pc=s[1]/m[3]*100;return `<div class="${s[0]}" style="width:${pc}%" title="${s[2]} ${Math.round(pc)}%">${pc>9?`${s[2]} ${Math.round(pc)}%`:''}</div>`}).join('')}</div></div>`).join('');
+
+$('forceList').innerHTML=FORCES.map(f=>`<div class="card"><h3>${esc(f[0])}</h3><p>${esc(f[1])}</p></div>`).join('');
+$('timeline').innerHTML=TL.map(t=>`<div class="phase"><div><div class="yr">${t[0]}</div><b>${esc(t[1])}</b></div><p style="margin:0">${esc(t[2])}</p></div>`).join('');
+$('cyberRows').innerHTML=CY.map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('');
+$('chList').innerHTML=CH.map(c=>`<div class="card"><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p></div>`).join('');
+$('planList').innerHTML=PLAN.map(p=>`<li><div><b>${esc(p[0])}</b>${esc(p[1])}</div></li>`).join('');
+$('w2List').innerHTML=W2.map(w=>`<li>${esc(w)}</li>`).join('');
+$('srcList').innerHTML=SRC.map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join('');
+}
+</script>
+</body>
+</html>
